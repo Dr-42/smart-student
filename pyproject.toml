@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-student"
+version = "0.0.3-dev"
+description = "Low-compute non-stationary semantic memory and belief-revision engine (N=7 complex workspace + Tier-2/Tier-3 Z2 lattice)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
