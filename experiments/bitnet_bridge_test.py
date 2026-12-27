@@ -20,7 +20,7 @@ Tests three live bridges:
 To run with a LIVE Microsoft BitNet-b1.58-2B-4T server on Debian 12 / RTX 3050:
   git clone --recursive https://github.com/microsoft/BitNet.git
   cd BitNet && python3 setup_env.py -md models/BitNet-b1.58-2B-4T -q i2_s
-  python3 run_inference_server.py -m models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf -p 8080
+  python3 run_inference_server.py -m models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf --port 8080
   python3 experiments/bitnet_bridge_test.py
 """
 
