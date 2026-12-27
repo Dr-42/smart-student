@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE.
+
 """
 Two-Tailed Self-Learned Importance-Weighted Bucket Index (0.0.2-pre)
 --------------------------------------------------------------------

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE.
+
 #!/usr/bin/env python3
 """
 0.0.1-pre Live Prototype: 3-Tier Semantic Memory Hierarchy

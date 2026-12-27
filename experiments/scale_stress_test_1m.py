@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE.
+
 """
 0.0.2-pre At-Scale Stress Test: 1,000,000 Z2 Concepts + 500 Non-Stationary Turns
 --------------------------------------------------------------------------------

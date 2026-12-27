@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE.
+
 #!/usr/bin/env julia
 # Minimal pure-Julia test of the 0.0.1-pre tensor-invariant core:
 #   - 2-qubit space C^2 (question basis) ⊗ C^2 (answer readout) with U(4) coupling

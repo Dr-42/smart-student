@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE.
+
 """
 Learned Front-End Encoder (X -> 64-bit Z2 Keys + Hermitian Q_t) for 0.0.2-pre
 ------------------------------------------------------------------------------

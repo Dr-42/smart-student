@@ -1,5 +1,7 @@
 # Semantic Encoding Architecture (`0.0.2-pre`)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 Experimental prototype of a low-compute, non-stationary semantic memory and belief-revision architecture designed for consumer hardware (e.g., 4 GB VRAM GPU).
 
 ## Core 3-Tier Architecture
@@ -44,3 +46,7 @@ python3 experiments/learned_frontend_002pre.py
 git remote set-url origin https://github.com/Dr-42/smart-student.git
 git push -u origin main
 ```
+
+## License
+
+This repository is licensed under the **MIT + NO CLAUDE License (`LicenseRef-MITNC-1.0`)**. See [LICENSE](./LICENSE) for full terms.
