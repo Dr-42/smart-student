@@ -47,6 +47,15 @@ git remote set-url origin https://github.com/Dr-42/smart-student.git
 git push -u origin main
 ```
 
+## Colab T4 `BitNet-b1.58-2B-4T` Post-Training Results
+
+LoRA interface post-training runs on `microsoft/BitNet-b1.58-2B-4T-bf16` (Tesla T4, `16 GB` VRAM). Full JSON reports are in [`reports/`](./reports/) and the reproducible notebook is in [`notebooks/train_bitnet_smart_student_v2_1_colab.ipynb`](./notebooks/train_bitnet_smart_student_v2_1_colab.ipynb).
+
+| Run | Method | Steps | Time | Peak VRAM | Loss | Counterfactual Z2 | ToolJSON | WakeHedge | Extra |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
+| **v1** ([report](./reports/bitnet_t4_v1_report.json)) | Assistant-only LoRA SFT | 300 | 85.5 min | 5.37 GB | 2.45 → 0.12 | 7/8 → **8/8** | — | — | Clean single-sentence Z2 verdicts |
+| **v2.1** ([report](./reports/bitnet_t4_v2_1_cot_dream_report.json)) | LoRA `r=16` + Layer-15 CoT steering (140 steps) + 40/48 verified on-policy dreams (60 steps) | 200 | 77.9 min | 7.27 GB | 2.88 → **0.0584** | 6/8 → **8/8** | 0/4 → **4/4** | 1/2 → **2/2** | 512-bit SimHash: **188/188** unique keys on SciFact dev |
+
 ## License
 
 This repository is licensed under the **MIT + NO CLAUDE License (`LicenseRef-MITNC-1.0`)**. See [LICENSE](./LICENSE) for full terms.

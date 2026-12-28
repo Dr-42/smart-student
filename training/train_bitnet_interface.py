@@ -91,7 +91,7 @@ def main():
     from peft import LoraConfig, get_peft_model
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    dtype = torch.bfloat16 if (device == "cuda" or torch.cpu.is_bf16_supported()) else torch.float32
+    dtype = torch.bfloat16 if (device == "cuda" or getattr(torch.cpu, "is_bf16_supported", lambda: False)()) else torch.float32
     print(f"[init] Loading {args.model} on {device} ({dtype})...")
 
     tokenizer = AutoTokenizer.from_pretrained(args.model)

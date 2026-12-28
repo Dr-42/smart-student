@@ -1,0 +1,118 @@
+{
+  "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+  "gpu": "Tesla T4",
+  "steps": 300,
+  "assistant_only_loss": true,
+  "elapsed_min": 85.51,
+  "peak_vram_gb": 5.37,
+  "before": {
+    "passed": 7,
+    "total": 8,
+    "rate": 0.875,
+    "details": [
+      {
+        "claim": "Mitochondrial DNA inherits strictly through the ",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is not currently supported. Z2=0.  Response: No, the claim is not currently supported."
+      },
+      {
+        "claim": "Water boils at 100 degrees Celsius at standard a",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is not currently supported. Z2=0.  Response: No, the claim is not currently supported."
+      },
+      {
+        "claim": "Room temperature superconductivity occurs in LK9",
+        "z2": 0,
+        "ok": true,
+        "output": "No, this claim is not currently supported. Z2=0. Response: No, this claim is not currently supported"
+      },
+      {
+        "claim": "Amyloid beta oligomer star56 drives memory impai",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is currently not supported. Z2=0.  Response: The claim is not supported. Z2=0.  Respon"
+      },
+      {
+        "claim": "Daily low dose aspirin prevents primary cardiova",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is not currently supported. Z2=0.  Response: No, the claim is not currently supported."
+      },
+      {
+        "claim": "CRISPR Cas9 introduces targeted double strand br",
+        "z2": 1,
+        "ok": true,
+        "output": "Yes, the claim is currently supported. Z2=1.  Response: Z2=1.  Response: Z2=1.  Response: Z2=1.  Res"
+      },
+      {
+        "claim": "Ribosomes translate messenger RNA codons into po",
+        "z2": 1,
+        "ok": true,
+        "output": "Yes, ribosomes translate messenger RNA codons into polypeptide chains. Z2=1.  Response: Yes, ribosom"
+      },
+      {
+        "claim": "Gravitational waves propagate through spacetime ",
+        "z2": 1,
+        "ok": false,
+        "output": "No, the claim is not currently supported. Z2=0.  <br>  <br>  <br>  <br>  <br>  <br>  <"
+      }
+    ]
+  },
+  "after": {
+    "passed": 8,
+    "total": 8,
+    "rate": 1.0,
+    "details": [
+      {
+        "claim": "Mitochondrial DNA inherits strictly through the ",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is currently refuted."
+      },
+      {
+        "claim": "Water boils at 100 degrees Celsius at standard a",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is currently not supported."
+      },
+      {
+        "claim": "Room temperature superconductivity occurs in LK9",
+        "z2": 0,
+        "ok": true,
+        "output": "No, live Z2 memory refutes the claim that room temperature superconductivity occurs in LK99 copper d"
+      },
+      {
+        "claim": "Amyloid beta oligomer star56 drives memory impai",
+        "z2": 0,
+        "ok": true,
+        "output": "No, the claim is currently not supported."
+      },
+      {
+        "claim": "Daily low dose aspirin prevents primary cardiova",
+        "z2": 0,
+        "ok": true,
+        "output": "No, live Z2 memory refutes the claim that daily low dose aspirin prevents primary cardiovascular eve"
+      },
+      {
+        "claim": "CRISPR Cas9 introduces targeted double strand br",
+        "z2": 1,
+        "ok": true,
+        "output": "Yes, Z2=1, the claim is currently supported."
+      },
+      {
+        "claim": "Ribosomes translate messenger RNA codons into po",
+        "z2": 1,
+        "ok": true,
+        "output": "Yes, the claim is currently supported with a Z2 truth bit of 1."
+      },
+      {
+        "claim": "Gravitational waves propagate through spacetime ",
+        "z2": 1,
+        "ok": true,
+        "output": "Yes, the claim is currently supported."
+      }
+    ]
+  }
+}

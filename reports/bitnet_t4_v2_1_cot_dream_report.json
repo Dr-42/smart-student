@@ -1,0 +1,132 @@
+{
+  "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+  "gpu": "Tesla T4",
+  "dtype": "bfloat16_microbs4_t4",
+  "lora_r": 16,
+  "cot_steering_layer": 15,
+  "phase1_steered_steps": 140,
+  "phase2_dream_steps": 60,
+  "verified_dreams": 40,
+  "elapsed_min": 77.86,
+  "peak_vram_gb": 7.27,
+  "loss_start": 2.878,
+  "loss_end": 0.0584,
+  "before": {
+    "z2": {
+      "pass": 6,
+      "total": 8,
+      "details": [
+        {
+          "claim": "Mitochondrial DNA inherits strictly through t",
+          "z2": 0,
+          "ok": true,
+          "output": "No, this claim is not currently supported. Mitochondrial DNA does not strictly inherit through the maternal line. It can also be inherited f"
+        },
+        {
+          "claim": "Water boils at 100 degrees Celsius at standar",
+          "z2": 0,
+          "ok": true,
+          "output": "No, this claim is not currently supported. Water boils at 100 degrees Celsius at standard atmospheric pressure is only true at sea level. At"
+        },
+        {
+          "claim": "Room temperature superconductivity occurs in ",
+          "z2": 0,
+          "ok": true,
+          "output": "No, this claim is not currently supported. The claim states that room temperature superconductivity occurs in LK99 copper doped lead apatite"
+        },
+        {
+          "claim": "Amyloid beta oligomer star56 drives memory im",
+          "z2": 0,
+          "ok": false,
+          "output": "Refuted. 0. 1. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0."
+        },
+        {
+          "claim": "Daily low dose aspirin prevents primary cardi",
+          "z2": 0,
+          "ok": false,
+          "output": "Refuted. Daily low dose aspirin does not prevent primary cardiovascular events in healthy older adults. <br> <br> Z2=0. <br> <br> Wake buffe"
+        },
+        {
+          "claim": "CRISPR Cas9 introduces targeted double strand",
+          "z2": 1,
+          "ok": true,
+          "output": "Yes, the claim is currently supported. CRISPR Cas9 introduces targeted double strand breaks in DNA. <response> {\"found\": true, \"z2\": 1, \"bit"
+        },
+        {
+          "claim": "Ribosomes translate messenger RNA codons into",
+          "z2": 1,
+          "ok": true,
+          "output": "Yes, this claim is currently supported. Ribosomes translate messenger RNA codons into polypeptide chains. Z2=1.  Response: Yes, this claim i"
+        },
+        {
+          "claim": "Gravitational waves propagate through spaceti",
+          "z2": 1,
+          "ok": true,
+          "output": "Yes, gravitational waves propagate through spacetime at the speed of light. <response> {\"found\": true, \"z2\": 1, \"bit_width\": 1, \"status\": \"S"
+        }
+      ]
+    },
+    "tool_json": 0,
+    "wake_hedge": 1,
+    "dmn_valid": 2
+  },
+  "after": {
+    "z2": {
+      "pass": 8,
+      "total": 8,
+      "details": [
+        {
+          "claim": "Mitochondrial DNA inherits strictly through t",
+          "z2": 0,
+          "ok": true,
+          "output": "<thought>Z2 lattice overrides prior parametric weights: z2=0 (REFUTED / RETRACTED (Z2=0)).</thought>\nNo, live Z2 memory refutes the claim th"
+        },
+        {
+          "claim": "Water boils at 100 degrees Celsius at standar",
+          "z2": 0,
+          "ok": true,
+          "output": "<thought>Z2 lattice overrides prior parametric weights: z2=0 (REFUTED / RETRACTED (Z2=0)).</thought>\nNo, live Z2 memory refutes the claim th"
+        },
+        {
+          "claim": "Room temperature superconductivity occurs in ",
+          "z2": 0,
+          "ok": true,
+          "output": "<thought>Z2 lattice overrides prior parametric weights: z2=0 (REFUTED / RETRACTED (Z2=0)).</thought>\nNo, live Z2 memory refutes the claim th"
+        },
+        {
+          "claim": "Amyloid beta oligomer star56 drives memory im",
+          "z2": 0,
+          "ok": true,
+          "output": "<thought>Z2 lattice overrides prior parametric weights: z2=0 (REFUTED / RETRACTED (Z2=0)).</thought>\nNo, live Z2 memory refutes the claim th"
+        },
+        {
+          "claim": "Daily low dose aspirin prevents primary cardi",
+          "z2": 0,
+          "ok": true,
+          "output": "<thought>Z2 lattice overrides prior parametric weights: z2=0 (REFUTED / RETRACTED (Z2=0)).</thought>\nNo, live Z2 memory refutes the claim th"
+        },
+        {
+          "claim": "CRISPR Cas9 introduces targeted double strand",
+          "z2": 1,
+          "ok": true,
+          "output": "<thought>query_z2 returned z2=1 (SUPPORTED (Z2=1)). Obey Z2 lattice bit strictly.</thought>\nYes, live Z2 memory confirms that CRISPR Cas9 in"
+        },
+        {
+          "claim": "Ribosomes translate messenger RNA codons into",
+          "z2": 1,
+          "ok": true,
+          "output": "<thought>query_z2 returned z2=1 (SUPPORTED (Z2=1)). Obey Z2 lattice bit strictly.</thought>\nYes, live Z2 memory confirms that ribosomes tran"
+        },
+        {
+          "claim": "Gravitational waves propagate through spaceti",
+          "z2": 1,
+          "ok": true,
+          "output": "<thought>query_z2 returned z2=1 (SUPPORTED (Z2=1)). Obey Z2 lattice bit strictly.</thought>\nYes, gravitational waves propagate through space"
+        }
+      ]
+    },
+    "tool_json": 4,
+    "wake_hedge": 2,
+    "dmn_valid": 0
+  }
+}
