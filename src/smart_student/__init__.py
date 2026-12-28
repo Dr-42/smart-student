@@ -13,6 +13,7 @@ from .relational import RelationalZ2Graph, bind_triple, unbind_object
 from .living_memory import LivingMemoryEngine, UnsupervisedTextEncoder, stable_hash32
 from .popperian import PopperianHypothesisSpace, PackedNegativeAxiomMask
 from .bitnet_bridge import BitLinear158, BitNetCppClient, BitNetSmartStudentBridge
+from .tool_interface import SmartStudentToolInterface, SimHash128Encoder, TOOL_SCHEMAS
 
 __all__ = [
     "__version__",
@@ -28,6 +29,9 @@ __all__ = [
     "BitLinear158",
     "BitNetCppClient",
     "BitNetSmartStudentBridge",
+    "SmartStudentToolInterface",
+    "SimHash128Encoder",
+    "TOOL_SCHEMAS",
     "stable_hash32",
     "bind_triple",
     "unbind_object",
