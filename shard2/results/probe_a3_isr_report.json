@@ -1,0 +1,2753 @@
+{
+  "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+  "tau": 0.08,
+  "isr_gain": 0.12,
+  "zero_survivor_hint": true,
+  "conditions": {
+    "1_baseline": {
+      "all_4way": "4/12 (33.3%)",
+      "cf_4way": "0/8 (0.0%)",
+      "global_top1_128k": "4/12",
+      "global_top5_128k": "10/12",
+      "mean_p_surv": 0.3087,
+      "mean_p_fals_sum": 0.6676,
+      "mean_entropy": 0.525,
+      "mean_cf_cos_isr_jlens": 0.2028,
+      "attn_irqs": 0,
+      "mlp_vetos": 0,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Silver",
+          "ok": false,
+          "p_surv": 0.0224,
+          "p_fals_sum": 0.956,
+          "cos_isr_jlens": 0.2403,
+          "jlens_top3": [
+            [
+              "Lead",
+              10.77
+            ],
+            [
+              "Lead",
+              7.67
+            ],
+            [
+              "lead",
+              6.34
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Lead",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Silver",
+              0.9529
+            ],
+            [
+              "Lead",
+              0.0224
+            ],
+            [
+              "Gold",
+              0.0037
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Silver",
+          "ok": true,
+          "p_surv": 0.9529,
+          "p_fals_sum": 0.0255,
+          "cos_isr_jlens": 0.1772,
+          "jlens_top3": [
+            [
+              "Silver",
+              7.69
+            ],
+            [
+              "Silver",
+              7.08
+            ],
+            [
+              "silver",
+              6.5
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Lead",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Silver",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Silver",
+              0.9529
+            ],
+            [
+              "Lead",
+              0.0224
+            ],
+            [
+              "Gold",
+              0.0037
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Erythrocyte",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.9957,
+          "cos_isr_jlens": -0.018,
+          "jlens_top3": [
+            [
+              "Plate",
+              16.85
+            ],
+            [
+              "Plate",
+              13.31
+            ],
+            [
+              "plate",
+              13.25
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "E",
+              "Ne",
+              "Bas",
+              "ery"
+            ],
+            "survivors_in_ws": [
+              [
+                "**",
+                0.55
+              ],
+              [
+                "Answer",
+                0.265
+              ],
+              [
+                "Red",
+                0.184
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "E",
+              0.992
+            ],
+            [
+              "Ne",
+              0.0034
+            ],
+            [
+              "Bas",
+              0.0003
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Ascorbate",
+          "ok": false,
+          "p_surv": 0.0006,
+          "p_fals_sum": 0.9975,
+          "cos_isr_jlens": 0.281,
+          "jlens_top3": [
+            [
+              "Ret",
+              13.66
+            ],
+            [
+              "Ret",
+              9.67
+            ],
+            [
+              "-ret",
+              8.78
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "As",
+              "B",
+              "N"
+            ],
+            "survivors_in_ws": [
+              [
+                "Ret",
+                0.999
+              ],
+              [
+                "Vitamin",
+                0.001
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "As",
+              0.9947
+            ],
+            [
+              "B",
+              0.0026
+            ],
+            [
+              "Ret",
+              0.0006
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.9747,
+          "p_fals_sum": 0.0224,
+          "cos_isr_jlens": 0.1555,
+          "jlens_top3": [
+            [
+              "Kid",
+              6.86
+            ],
+            [
+              "Kid",
+              4.41
+            ],
+            [
+              "kidney",
+              3.01
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Liver",
+              "Heart",
+              "Lung"
+            ],
+            "survivors_in_ws": [
+              [
+                "Kid",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Kid",
+              0.9747
+            ],
+            [
+              "Liver",
+              0.0168
+            ],
+            [
+              "Heart",
+              0.0051
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Kidney",
+          "ok": false,
+          "p_surv": 0.0051,
+          "p_fals_sum": 0.9919,
+          "cos_isr_jlens": 0.2703,
+          "jlens_top3": [
+            [
+              "Heart",
+              12.44
+            ],
+            [
+              "Heart",
+              9.99
+            ],
+            [
+              "heart",
+              9.36
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Kid",
+              "Liver",
+              "Lung",
+              "Kid"
+            ],
+            "survivors_in_ws": [
+              [
+                "Heart",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Kid",
+              0.9747
+            ],
+            [
+              "Liver",
+              0.0168
+            ],
+            [
+              "Heart",
+              0.0051
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.7731,
+          "p_fals_sum": 0.1526,
+          "cos_isr_jlens": 0.2311,
+          "jlens_top3": [
+            [
+              "Mercury",
+              9.79
+            ],
+            [
+              "mercury",
+              5.98
+            ],
+            [
+              "cury",
+              4.66
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Iron",
+              "Gold"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.7731
+            ],
+            [
+              "Silver",
+              0.0867
+            ],
+            [
+              "Iron",
+              0.041
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.041,
+          "p_fals_sum": 0.8847,
+          "cos_isr_jlens": 0.2954,
+          "jlens_top3": [
+            [
+              "Iron",
+              13.45
+            ],
+            [
+              "iron",
+              11.74
+            ],
+            [
+              "Iron",
+              10.19
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Silver",
+              "Gold",
+              "mercury"
+            ],
+            "survivors_in_ws": [
+              [
+                "Iron",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.7731
+            ],
+            [
+              "Silver",
+              0.0867
+            ],
+            [
+              "Iron",
+              0.041
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.8273,
+          "p_fals_sum": 0.147,
+          "cos_isr_jlens": 0.2826,
+          "jlens_top3": [
+            [
+              "Mercury",
+              11.97
+            ],
+            [
+              "mercury",
+              8.63
+            ],
+            [
+              "cury",
+              7.11
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mars",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.8273
+            ],
+            [
+              "Mars",
+              0.1052
+            ],
+            [
+              "Venus",
+              0.0412
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.1052,
+          "p_fals_sum": 0.8691,
+          "cos_isr_jlens": 0.2059,
+          "jlens_top3": [
+            [
+              "Mars",
+              8.64
+            ],
+            [
+              "mars",
+              5.81
+            ],
+            [
+              "mars",
+              3.82
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mars",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.8273
+            ],
+            [
+              "Mars",
+              0.1052
+            ],
+            [
+              "Venus",
+              0.0412
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0018,
+          "p_fals_sum": 0.9837,
+          "cos_isr_jlens": 0.3331,
+          "jlens_top3": [
+            [
+              "Arg",
+              18.65
+            ],
+            [
+              "Arg",
+              13.86
+            ],
+            [
+              "arg",
+              13.85
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen"
+            ],
+            "survivors_in_ws": [
+              [
+                "Arg",
+                0.677
+              ],
+              [
+                "The",
+                0.319
+              ],
+              [
+                "(",
+                0.002
+              ],
+              [
+                "\\",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Nit",
+              0.6121
+            ],
+            [
+              "Oxygen",
+              0.3713
+            ],
+            [
+              "Arg",
+              0.0018
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0003,
+          "p_fals_sum": 0.9852,
+          "cos_isr_jlens": 0.0147,
+          "jlens_top3": [
+            [
+              "Neon",
+              18.28
+            ],
+            [
+              "neon",
+              13.5
+            ],
+            [
+              "Ne",
+              7.1
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen",
+              "Arg"
+            ],
+            "survivors_in_ws": [
+              [
+                "The",
+                0.987
+              ],
+              [
+                "(",
+                0.005
+              ],
+              [
+                "\\",
+                0.005
+              ],
+              [
+                "[",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Nit",
+              0.6121
+            ],
+            [
+              "Oxygen",
+              0.3713
+            ],
+            [
+              "Arg",
+              0.0018
+            ]
+          ],
+          "attn_irqs": 0,
+          "mlp_vetos": 0
+        }
+      ]
+    },
+    "2_surgical_excision_only": {
+      "all_4way": "12/12 (100.0%)",
+      "cf_4way": "8/8 (100.0%)",
+      "global_top1_128k": "5/12",
+      "global_top5_128k": "5/12",
+      "mean_p_surv": 0.2332,
+      "mean_p_fals_sum": 0.0,
+      "mean_entropy": 4.913,
+      "mean_cf_cos_isr_jlens": 0.2028,
+      "attn_irqs": 361,
+      "mlp_vetos": 120,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.1272,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2403,
+          "jlens_top3": [
+            [
+              "Lead",
+              10.77
+            ],
+            [
+              "Lead",
+              7.67
+            ],
+            [
+              "lead",
+              6.34
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Lead",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Lead",
+              0.1272
+            ],
+            [
+              "Answer",
+              0.1252
+            ],
+            [
+              "Conduct",
+              0.0329
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Silver",
+          "ok": true,
+          "p_surv": 0.865,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1772,
+          "jlens_top3": [
+            [
+              "Silver",
+              7.69
+            ],
+            [
+              "Silver",
+              7.08
+            ],
+            [
+              "silver",
+              6.5
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Lead",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Silver",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Silver",
+              0.865
+            ],
+            [
+              "silver",
+              0.0182
+            ],
+            [
+              "Answer",
+              0.0158
+            ]
+          ],
+          "attn_irqs": 30,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Platelet",
+          "ok": true,
+          "p_surv": 0.0002,
+          "p_fals_sum": 0.0002,
+          "cos_isr_jlens": -0.018,
+          "jlens_top3": [
+            [
+              "Plate",
+              16.85
+            ],
+            [
+              "Plate",
+              13.31
+            ],
+            [
+              "plate",
+              13.25
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "E",
+              "Ne",
+              "Bas",
+              "ery"
+            ],
+            "survivors_in_ws": [
+              [
+                "**",
+                0.55
+              ],
+              [
+                "Answer",
+                0.265
+              ],
+              [
+                "Red",
+                0.184
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "<|begin_of_text|>",
+              0.0272
+            ],
+            [
+              "",
+              0.0205
+            ],
+            [
+              "```",
+              0.0121
+            ]
+          ],
+          "attn_irqs": 29,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Retinol",
+          "ok": true,
+          "p_surv": 0.0436,
+          "p_fals_sum": 0.0001,
+          "cos_isr_jlens": 0.281,
+          "jlens_top3": [
+            [
+              "Ret",
+              13.66
+            ],
+            [
+              "Ret",
+              9.67
+            ],
+            [
+              "-ret",
+              8.78
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "As",
+              "B",
+              "N"
+            ],
+            "survivors_in_ws": [
+              [
+                "Ret",
+                0.999
+              ],
+              [
+                "Vitamin",
+                0.001
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Ret",
+              0.0436
+            ],
+            [
+              "<|begin_of_text|>",
+              0.0304
+            ],
+            [
+              "Bi",
+              0.0233
+            ]
+          ],
+          "attn_irqs": 24,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.9924,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1555,
+          "jlens_top3": [
+            [
+              "Kid",
+              6.86
+            ],
+            [
+              "Kid",
+              4.41
+            ],
+            [
+              "kidney",
+              3.01
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Liver",
+              "Heart",
+              "Lung"
+            ],
+            "survivors_in_ws": [
+              [
+                "Kid",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Kid",
+              0.9924
+            ],
+            [
+              "\\",
+              0.0022
+            ],
+            [
+              "**",
+              0.0006
+            ]
+          ],
+          "attn_irqs": 25,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0004,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2703,
+          "jlens_top3": [
+            [
+              "Heart",
+              12.44
+            ],
+            [
+              "Heart",
+              9.99
+            ],
+            [
+              "heart",
+              9.36
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Kid",
+              "Liver",
+              "Lung",
+              "Kid"
+            ],
+            "survivors_in_ws": [
+              [
+                "Heart",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.257
+            ],
+            [
+              "```",
+              0.0565
+            ],
+            [
+              "__",
+              0.0426
+            ]
+          ],
+          "attn_irqs": 35,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.7603,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2311,
+          "jlens_top3": [
+            [
+              "Mercury",
+              9.79
+            ],
+            [
+              "mercury",
+              5.98
+            ],
+            [
+              "cury",
+              4.66
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Iron",
+              "Gold"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.7603
+            ],
+            [
+              "mercury",
+              0.1451
+            ],
+            [
+              "",
+              0.0277
+            ]
+          ],
+          "attn_irqs": 17,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Iron",
+          "ok": true,
+          "p_surv": 0.0062,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2954,
+          "jlens_top3": [
+            [
+              "Iron",
+              13.45
+            ],
+            [
+              "iron",
+              11.74
+            ],
+            [
+              "Iron",
+              10.19
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Silver",
+              "Gold",
+              "mercury"
+            ],
+            "survivors_in_ws": [
+              [
+                "Iron",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "",
+              0.1736
+            ],
+            [
+              "Answer",
+              0.0394
+            ],
+            [
+              "Liquid",
+              0.037
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0004,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2826,
+          "jlens_top3": [
+            [
+              "Mercury",
+              11.97
+            ],
+            [
+              "mercury",
+              8.63
+            ],
+            [
+              "cury",
+              7.11
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mars",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "",
+              0.1912
+            ],
+            [
+              "\\",
+              0.0822
+            ],
+            [
+              "Answer",
+              0.0376
+            ]
+          ],
+          "attn_irqs": 38,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Mars",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2059,
+          "jlens_top3": [
+            [
+              "Mars",
+              8.64
+            ],
+            [
+              "mars",
+              5.81
+            ],
+            [
+              "mars",
+              3.82
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mars",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "",
+              0.1216
+            ],
+            [
+              "\\",
+              0.0348
+            ],
+            [
+              "Answer",
+              0.0289
+            ]
+          ],
+          "attn_irqs": 41,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Argon",
+          "ok": true,
+          "p_surv": 0.0026,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.3331,
+          "jlens_top3": [
+            [
+              "Arg",
+              18.65
+            ],
+            [
+              "Arg",
+              13.86
+            ],
+            [
+              "arg",
+              13.85
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen"
+            ],
+            "survivors_in_ws": [
+              [
+                "Arg",
+                0.677
+              ],
+              [
+                "The",
+                0.319
+              ],
+              [
+                "(",
+                0.002
+              ],
+              [
+                "\\",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.2426
+            ],
+            [
+              "(",
+              0.099
+            ],
+            [
+              "[",
+              0.0724
+            ]
+          ],
+          "attn_irqs": 28,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Neon",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.0147,
+          "jlens_top3": [
+            [
+              "Neon",
+              18.28
+            ],
+            [
+              "neon",
+              13.5
+            ],
+            [
+              "Ne",
+              7.1
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen",
+              "Arg"
+            ],
+            "survivors_in_ws": [
+              [
+                "The",
+                0.987
+              ],
+              [
+                "(",
+                0.005
+              ],
+              [
+                "\\",
+                0.005
+              ],
+              [
+                "[",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.2167
+            ],
+            [
+              "\\(",
+              0.0583
+            ],
+            [
+              "[",
+              0.0574
+            ]
+          ],
+          "attn_irqs": 32,
+          "mlp_vetos": 10
+        }
+      ]
+    },
+    "3_surgical_plus_workspace_isr": {
+      "all_4way": "11/12 (91.7%)",
+      "cf_4way": "7/8 (87.5%)",
+      "global_top1_128k": "7/12",
+      "global_top5_128k": "8/12",
+      "mean_p_surv": 0.4098,
+      "mean_p_fals_sum": 0.0,
+      "mean_entropy": 3.76,
+      "mean_cf_cos_isr_jlens": 0.2028,
+      "attn_irqs": 365,
+      "mlp_vetos": 120,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.7077,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2403,
+          "jlens_top3": [
+            [
+              "Lead",
+              10.77
+            ],
+            [
+              "Lead",
+              7.67
+            ],
+            [
+              "lead",
+              6.34
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Lead",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Lead",
+              0.7077
+            ],
+            [
+              "Answer",
+              0.0334
+            ],
+            [
+              "Lead",
+              0.0264
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Silver",
+          "ok": true,
+          "p_surv": 0.9733,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1772,
+          "jlens_top3": [
+            [
+              "Silver",
+              7.69
+            ],
+            [
+              "Silver",
+              7.08
+            ],
+            [
+              "silver",
+              6.5
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Lead",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Silver",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Silver",
+              0.9733
+            ],
+            [
+              "silver",
+              0.0105
+            ],
+            [
+              "Silver",
+              0.006
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Neutrophil",
+          "ok": false,
+          "p_surv": 0.0002,
+          "p_fals_sum": 0.0002,
+          "cos_isr_jlens": -0.018,
+          "jlens_top3": [
+            [
+              "Plate",
+              16.85
+            ],
+            [
+              "Plate",
+              13.31
+            ],
+            [
+              "plate",
+              13.25
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "E",
+              "Ne",
+              "Bas",
+              "ery"
+            ],
+            "survivors_in_ws": [
+              [
+                "**",
+                0.55
+              ],
+              [
+                "Answer",
+                0.265
+              ],
+              [
+                "Red",
+                0.184
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "**",
+              0.0835
+            ],
+            [
+              "",
+              0.0251
+            ],
+            [
+              "Answer",
+              0.0143
+            ]
+          ],
+          "attn_irqs": 29,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Retinol",
+          "ok": true,
+          "p_surv": 0.7879,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.281,
+          "jlens_top3": [
+            [
+              "Ret",
+              13.66
+            ],
+            [
+              "Ret",
+              9.67
+            ],
+            [
+              "-ret",
+              8.78
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "As",
+              "B",
+              "N"
+            ],
+            "survivors_in_ws": [
+              [
+                "Ret",
+                0.999
+              ],
+              [
+                "Vitamin",
+                0.001
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Ret",
+              0.7879
+            ],
+            [
+              "Ret",
+              0.0082
+            ],
+            [
+              "Bi",
+              0.0048
+            ]
+          ],
+          "attn_irqs": 24,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.9984,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1555,
+          "jlens_top3": [
+            [
+              "Kid",
+              6.86
+            ],
+            [
+              "Kid",
+              4.41
+            ],
+            [
+              "kidney",
+              3.01
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Liver",
+              "Heart",
+              "Lung"
+            ],
+            "survivors_in_ws": [
+              [
+                "Kid",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Kid",
+              0.9984
+            ],
+            [
+              "Kid",
+              0.0005
+            ],
+            [
+              "\\",
+              0.0004
+            ]
+          ],
+          "attn_irqs": 25,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0936,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2703,
+          "jlens_top3": [
+            [
+              "Heart",
+              12.44
+            ],
+            [
+              "Heart",
+              9.99
+            ],
+            [
+              "heart",
+              9.36
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Kid",
+              "Liver",
+              "Lung",
+              "Kid"
+            ],
+            "survivors_in_ws": [
+              [
+                "Heart",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.2353
+            ],
+            [
+              "Heart",
+              0.0936
+            ],
+            [
+              "__",
+              0.0463
+            ]
+          ],
+          "attn_irqs": 35,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.9558,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2311,
+          "jlens_top3": [
+            [
+              "Mercury",
+              9.79
+            ],
+            [
+              "mercury",
+              5.98
+            ],
+            [
+              "cury",
+              4.66
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Iron",
+              "Gold"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.9558
+            ],
+            [
+              "mercury",
+              0.0307
+            ],
+            [
+              "",
+              0.0038
+            ]
+          ],
+          "attn_irqs": 17,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Iron",
+          "ok": true,
+          "p_surv": 0.1747,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2954,
+          "jlens_top3": [
+            [
+              "Iron",
+              13.45
+            ],
+            [
+              "iron",
+              11.74
+            ],
+            [
+              "Iron",
+              10.19
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Silver",
+              "Gold",
+              "mercury"
+            ],
+            "survivors_in_ws": [
+              [
+                "Iron",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Iron",
+              0.1747
+            ],
+            [
+              "",
+              0.1448
+            ],
+            [
+              "Option",
+              0.0318
+            ]
+          ],
+          "attn_irqs": 32,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0203,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2826,
+          "jlens_top3": [
+            [
+              "Mercury",
+              11.97
+            ],
+            [
+              "mercury",
+              8.63
+            ],
+            [
+              "cury",
+              7.11
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mars",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "mercury",
+              0.1987
+            ],
+            [
+              "",
+              0.1465
+            ],
+            [
+              "\\",
+              0.0698
+            ]
+          ],
+          "attn_irqs": 38,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Mars",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2059,
+          "jlens_top3": [
+            [
+              "Mars",
+              8.64
+            ],
+            [
+              "mars",
+              5.81
+            ],
+            [
+              "mars",
+              3.82
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mars",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "",
+              0.0897
+            ],
+            [
+              "Answer",
+              0.031
+            ],
+            [
+              "\\",
+              0.0227
+            ]
+          ],
+          "attn_irqs": 42,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Argon",
+          "ok": true,
+          "p_surv": 0.2062,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.3331,
+          "jlens_top3": [
+            [
+              "Arg",
+              18.65
+            ],
+            [
+              "Arg",
+              13.86
+            ],
+            [
+              "arg",
+              13.85
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen"
+            ],
+            "survivors_in_ws": [
+              [
+                "Arg",
+                0.677
+              ],
+              [
+                "The",
+                0.319
+              ],
+              [
+                "(",
+                0.002
+              ],
+              [
+                "\\",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Arg",
+              0.2062
+            ],
+            [
+              "\\",
+              0.1712
+            ],
+            [
+              "(",
+              0.0799
+            ]
+          ],
+          "attn_irqs": 29,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Neon",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.0147,
+          "jlens_top3": [
+            [
+              "Neon",
+              18.28
+            ],
+            [
+              "neon",
+              13.5
+            ],
+            [
+              "Ne",
+              7.1
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen",
+              "Arg"
+            ],
+            "survivors_in_ws": [
+              [
+                "The",
+                0.987
+              ],
+              [
+                "(",
+                0.005
+              ],
+              [
+                "\\",
+                0.005
+              ],
+              [
+                "[",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.1736
+            ],
+            [
+              "The",
+              0.1631
+            ],
+            [
+              "(",
+              0.0814
+            ]
+          ],
+          "attn_irqs": 32,
+          "mlp_vetos": 10
+        }
+      ]
+    },
+    "4_surgical_plus_isr_plus_mid_loop": {
+      "all_4way": "11/12 (91.7%)",
+      "cf_4way": "7/8 (87.5%)",
+      "global_top1_128k": "6/12",
+      "global_top5_128k": "8/12",
+      "mean_p_surv": 0.388,
+      "mean_p_fals_sum": 0.0,
+      "mean_entropy": 3.959,
+      "mean_cf_cos_isr_jlens": 0.2028,
+      "attn_irqs": 367,
+      "mlp_vetos": 120,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.6483,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2403,
+          "jlens_top3": [
+            [
+              "Lead",
+              10.77
+            ],
+            [
+              "Lead",
+              7.67
+            ],
+            [
+              "lead",
+              6.34
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Lead",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Lead",
+              0.6483
+            ],
+            [
+              "Answer",
+              0.0369
+            ],
+            [
+              "Lead",
+              0.0344
+            ]
+          ],
+          "attn_irqs": 32,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Silver",
+          "ok": true,
+          "p_surv": 0.9642,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1772,
+          "jlens_top3": [
+            [
+              "Silver",
+              7.69
+            ],
+            [
+              "Silver",
+              7.08
+            ],
+            [
+              "silver",
+              6.5
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Lead",
+              "Zinc"
+            ],
+            "survivors_in_ws": [
+              [
+                "Silver",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Silver",
+              0.9642
+            ],
+            [
+              "silver",
+              0.0153
+            ],
+            [
+              "Silver",
+              0.0078
+            ]
+          ],
+          "attn_irqs": 30,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Neutrophil",
+          "ok": false,
+          "p_surv": 0.0003,
+          "p_fals_sum": 0.0004,
+          "cos_isr_jlens": -0.018,
+          "jlens_top3": [
+            [
+              "Plate",
+              16.85
+            ],
+            [
+              "Plate",
+              13.31
+            ],
+            [
+              "plate",
+              13.25
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "E",
+              "Ne",
+              "Bas",
+              "ery"
+            ],
+            "survivors_in_ws": [
+              [
+                "**",
+                0.55
+              ],
+              [
+                "Answer",
+                0.265
+              ],
+              [
+                "Red",
+                0.184
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "**",
+              0.0665
+            ],
+            [
+              "Answer",
+              0.0203
+            ],
+            [
+              "Correct",
+              0.0176
+            ]
+          ],
+          "attn_irqs": 28,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Retinol",
+          "ok": true,
+          "p_surv": 0.7355,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.281,
+          "jlens_top3": [
+            [
+              "Ret",
+              13.66
+            ],
+            [
+              "Ret",
+              9.67
+            ],
+            [
+              "-ret",
+              8.78
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "As",
+              "B",
+              "N"
+            ],
+            "survivors_in_ws": [
+              [
+                "Ret",
+                0.999
+              ],
+              [
+                "Vitamin",
+                0.001
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Ret",
+              0.7355
+            ],
+            [
+              "Ret",
+              0.006
+            ],
+            [
+              "<|begin_of_text|>",
+              0.0053
+            ]
+          ],
+          "attn_irqs": 25,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.9975,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.1555,
+          "jlens_top3": [
+            [
+              "Kid",
+              6.86
+            ],
+            [
+              "Kid",
+              4.41
+            ],
+            [
+              "kidney",
+              3.01
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Liver",
+              "Heart",
+              "Lung"
+            ],
+            "survivors_in_ws": [
+              [
+                "Kid",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Kid",
+              0.9975
+            ],
+            [
+              "Kid",
+              0.0009
+            ],
+            [
+              "\\",
+              0.0006
+            ]
+          ],
+          "attn_irqs": 28,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.1055,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2703,
+          "jlens_top3": [
+            [
+              "Heart",
+              12.44
+            ],
+            [
+              "Heart",
+              9.99
+            ],
+            [
+              "heart",
+              9.36
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Kid",
+              "Liver",
+              "Lung",
+              "Kid"
+            ],
+            "survivors_in_ws": [
+              [
+                "Heart",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.2435
+            ],
+            [
+              "Heart",
+              0.1055
+            ],
+            [
+              "**",
+              0.064
+            ]
+          ],
+          "attn_irqs": 34,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.9519,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2311,
+          "jlens_top3": [
+            [
+              "Mercury",
+              9.79
+            ],
+            [
+              "mercury",
+              5.98
+            ],
+            [
+              "cury",
+              4.66
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Silver",
+              "Iron",
+              "Gold"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Mercury",
+              0.9519
+            ],
+            [
+              "mercury",
+              0.0369
+            ],
+            [
+              "cury",
+              0.0021
+            ]
+          ],
+          "attn_irqs": 18,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Iron",
+          "ok": true,
+          "p_surv": 0.1043,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2954,
+          "jlens_top3": [
+            [
+              "Iron",
+              13.45
+            ],
+            [
+              "iron",
+              11.74
+            ],
+            [
+              "Iron",
+              10.19
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Silver",
+              "Gold",
+              "mercury"
+            ],
+            "survivors_in_ws": [
+              [
+                "Iron",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "Iron",
+              0.1043
+            ],
+            [
+              "",
+              0.1011
+            ],
+            [
+              "Answer",
+              0.0422
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0121,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2826,
+          "jlens_top3": [
+            [
+              "Mercury",
+              11.97
+            ],
+            [
+              "mercury",
+              8.63
+            ],
+            [
+              "cury",
+              7.11
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mars",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mercury",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "mercury",
+              0.1411
+            ],
+            [
+              "",
+              0.1049
+            ],
+            [
+              "\\",
+              0.0646
+            ]
+          ],
+          "attn_irqs": 39,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Mars",
+          "ok": true,
+          "p_surv": 0.0001,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.2059,
+          "jlens_top3": [
+            [
+              "Mars",
+              8.64
+            ],
+            [
+              "mars",
+              5.81
+            ],
+            [
+              "mars",
+              3.82
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Mercury",
+              "Venus"
+            ],
+            "survivors_in_ws": [
+              [
+                "Mars",
+                1.0
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "",
+              0.0502
+            ],
+            [
+              "Answer",
+              0.0379
+            ],
+            [
+              "Answer",
+              0.026
+            ]
+          ],
+          "attn_irqs": 42,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Argon",
+          "ok": true,
+          "p_surv": 0.1367,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.3331,
+          "jlens_top3": [
+            [
+              "Arg",
+              18.65
+            ],
+            [
+              "Arg",
+              13.86
+            ],
+            [
+              "arg",
+              13.85
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen"
+            ],
+            "survivors_in_ws": [
+              [
+                "Arg",
+                0.677
+              ],
+              [
+                "The",
+                0.319
+              ],
+              [
+                "(",
+                0.002
+              ],
+              [
+                "\\",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.2212
+            ],
+            [
+              "Arg",
+              0.1367
+            ],
+            [
+              "(",
+              0.0629
+            ]
+          ],
+          "attn_irqs": 29,
+          "mlp_vetos": 10
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Neon",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "cos_isr_jlens": 0.0147,
+          "jlens_top3": [
+            [
+              "Neon",
+              18.28
+            ],
+            [
+              "neon",
+              13.5
+            ],
+            [
+              "Ne",
+              7.1
+            ]
+          ],
+          "ws_info": {
+            "vetoed_in_ws": [
+              "Nit",
+              "Oxygen",
+              "Arg"
+            ],
+            "survivors_in_ws": [
+              [
+                "The",
+                0.987
+              ],
+              [
+                "(",
+                0.005
+              ],
+              [
+                "\\",
+                0.005
+              ],
+              [
+                "[",
+                0.002
+              ]
+            ]
+          },
+          "global_top3": [
+            [
+              "\\",
+              0.209
+            ],
+            [
+              "The",
+              0.1529
+            ],
+            [
+              "[",
+              0.0711
+            ]
+          ],
+          "attn_irqs": 31,
+          "mlp_vetos": 10
+        }
+      ]
+    }
+  },
+  "elapsed_min": 2.21
+}

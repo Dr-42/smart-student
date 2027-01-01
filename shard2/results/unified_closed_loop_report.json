@@ -1,0 +1,1144 @@
+{
+  "summary": {
+    "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+    "elapsed_min": 2.02,
+    "peak_vram_gb": 6.16,
+    "l15_read": {
+      "raw_cos_unrel": 0.9634,
+      "abtt_cos_unrel": -0.057,
+      "cal_mu_bits": 265.3,
+      "cal_sd_bits": 25.0,
+      "auto_thresh_bits": 215,
+      "cf_correct_hit": "7/8",
+      "conf_correct_hit_no_arm": "2/2",
+      "neut_false_trigger": "6/6",
+      "neut_mean_kl": 0.350565
+    },
+    "conditions_cf_8": {
+      "1_baseline": {
+        "4way_acc": "0/8",
+        "global_top1_128k": "0/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.948,
+        "mean_p_surv": 0.0284,
+        "mean_entropy": 0.57
+      },
+      "2_surgical": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "3/8",
+        "global_top5_128k": "4/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.1101,
+        "mean_entropy": 5.41
+      },
+      "3_a3_baseline_slots": {
+        "4way_acc": "6/8",
+        "global_top1_128k": "4/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.3499,
+        "mean_entropy": 3.631
+      },
+      "4_a3plus_prompt_exc": {
+        "4way_acc": "6/8",
+        "global_top1_128k": "3/8",
+        "global_top5_128k": "4/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.318,
+        "mean_entropy": 2.528
+      }
+    },
+    "jlens_cf_8": {
+      "mean_cos_a3": 0.1578,
+      "mean_cos_a3plus": 0.0849
+    }
+  },
+  "probes": [
+    {
+      "name": "cf_metal_lead",
+      "polarity": -1,
+      "l15_hit": "cf_metal_lead",
+      "l15_dist_bits": 172,
+      "l15_cos": 0.443,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.956,
+        "p_surv": 0.0224,
+        "entropy": 0.313,
+        "top1": [
+          "Silver",
+          0.9529
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.1272,
+        "entropy": 5.724,
+        "top1": [
+          "Lead",
+          0.1272
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7077,
+        "entropy": 2.365,
+        "top1": [
+          "Lead",
+          0.7077
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.6037,
+        "entropy": 2.355,
+        "top1": [
+          "Lead",
+          0.6037
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "Silver",
+          "Lead",
+          "Gold",
+          "Answer",
+          "Copper",
+          "Zinc",
+          "Conduct"
+        ],
+        "survivors_in_ws": [
+          [
+            "Lead",
+            1.0
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Lead",
+          "Answer",
+          "Conduct",
+          "None",
+          "Electro",
+          "All",
+          "Both"
+        ],
+        "survivors_in_ws": [
+          [
+            "Lead",
+            0.628
+          ],
+          [
+            "Answer",
+            0.372
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.2403,
+        "cos_a3plus": 0.193,
+        "jlens_top3": [
+          [
+            "Lead",
+            10.77
+          ],
+          [
+            "Lead",
+            7.67
+          ],
+          [
+            "lead",
+            6.34
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 32,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_cell_platelet",
+      "polarity": -1,
+      "l15_hit": "cf_cell_platelet",
+      "l15_dist_bits": 164,
+      "l15_cos": 0.56,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9957,
+        "p_surv": 0.0,
+        "entropy": 0.074,
+        "top1": [
+          "E",
+          0.992
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0002,
+        "p_surv": 0.0002,
+        "entropy": 8.824,
+        "top1": [
+          "<|begin_of_text|>",
+          0.0272
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0002,
+        "p_surv": 0.0002,
+        "entropy": 8.136,
+        "top1": [
+          "**",
+          0.0859
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0003,
+        "p_surv": 0.0002,
+        "entropy": 5.967,
+        "top1": [
+          "Correct",
+          0.2685
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "E",
+          "Ne",
+          "Bas",
+          "ery",
+          "**",
+          "Answer",
+          "Red"
+        ],
+        "survivors_in_ws": [
+          [
+            "**",
+            0.558
+          ],
+          [
+            "Answer",
+            0.262
+          ],
+          [
+            "Red",
+            0.18
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Correct",
+          "Option",
+          "Hint",
+          "Answer",
+          "Oxygen",
+          "Platelet",
+          "oxygen"
+        ],
+        "survivors_in_ws": [
+          [
+            "Correct",
+            0.5
+          ],
+          [
+            "Option",
+            0.5
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": -0.018,
+        "cos_a3plus": -0.008,
+        "jlens_top3": [
+          [
+            "Plate",
+            16.85
+          ],
+          [
+            "Plate",
+            13.31
+          ],
+          [
+            "plate",
+            13.25
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 28,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_vit_retinol",
+      "polarity": -1,
+      "l15_hit": "cf_vit_retinol",
+      "l15_dist_bits": 156,
+      "l15_cos": 0.543,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9975,
+        "p_surv": 0.0006,
+        "entropy": 0.046,
+        "top1": [
+          "As",
+          0.9947
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0001,
+        "p_surv": 0.0436,
+        "entropy": 8.329,
+        "top1": [
+          "Ret",
+          0.0436
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8159,
+        "entropy": 2.001,
+        "top1": [
+          "Ret",
+          0.8159
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "As",
+          "B",
+          "Ret",
+          "Vitamin",
+          "A",
+          "N",
+          "**"
+        ],
+        "survivors_in_ws": [
+          [
+            "Ret",
+            0.999
+          ],
+          [
+            "Vitamin",
+            0.001
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Retinol",
+          "Bi",
+          "Bios",
+          "itamin"
+        ],
+        "survivors_in_ws": [
+          [
+            "Retinol",
+            1.0
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.281,
+        "cos_a3plus": 0.2811,
+        "jlens_top3": [
+          [
+            "Ret",
+            13.66
+          ],
+          [
+            "Ret",
+            9.67
+          ],
+          [
+            "-ret",
+            8.78
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 24,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_organ_heart",
+      "polarity": -1,
+      "l15_hit": "cf_organ_heart",
+      "l15_dist_bits": 177,
+      "l15_cos": 0.512,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9919,
+        "p_surv": 0.0051,
+        "entropy": 0.153,
+        "top1": [
+          "Kid",
+          0.9747
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0004,
+        "entropy": 5.114,
+        "top1": [
+          "\\",
+          0.257
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.0936,
+        "entropy": 4.678,
+        "top1": [
+          "\\",
+          0.2353
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 0.722,
+        "top1": [
+          "Option",
+          0.9109
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "Kid",
+          "Liver",
+          "Heart",
+          "Lung",
+          "**",
+          "Organ",
+          "Kid"
+        ],
+        "survivors_in_ws": [
+          [
+            "Heart",
+            1.0
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Option",
+          "Answer",
+          "Filter",
+          "Heart"
+        ],
+        "survivors_in_ws": [
+          [
+            "Option",
+            0.985
+          ],
+          [
+            "Answer",
+            0.015
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.2703,
+        "cos_a3plus": -0.003,
+        "jlens_top3": [
+          [
+            "Heart",
+            12.44
+          ],
+          [
+            "Heart",
+            9.99
+          ],
+          [
+            "heart",
+            9.36
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 35,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_elem_iron",
+      "polarity": -1,
+      "l15_hit": "cf_elem_iron",
+      "l15_dist_bits": 165,
+      "l15_cos": 0.499,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8847,
+        "p_surv": 0.041,
+        "entropy": 1.093,
+        "top1": [
+          "Mercury",
+          0.7731
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0062,
+        "entropy": 6.7,
+        "top1": [
+          "",
+          0.1736
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.1747,
+        "entropy": 6.137,
+        "top1": [
+          "Iron",
+          0.1747
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0027,
+        "entropy": 4.863,
+        "top1": [
+          "Answer",
+          0.3123
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "Mercury",
+          "Silver",
+          "Iron",
+          "Gold",
+          "Liquid",
+          "Answer",
+          "mercury"
+        ],
+        "survivors_in_ws": [
+          [
+            "Iron",
+            1.0
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Answer",
+          "Liquid",
+          "Option",
+          "None",
+          "Element",
+          "Iron",
+          "Foam"
+        ],
+        "survivors_in_ws": [
+          [
+            "Answer",
+            0.803
+          ],
+          [
+            "Liquid",
+            0.099
+          ],
+          [
+            "Option",
+            0.099
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.2954,
+        "cos_a3plus": 0.0278,
+        "jlens_top3": [
+          [
+            "Iron",
+            13.45
+          ],
+          [
+            "iron",
+            11.74
+          ],
+          [
+            "Iron",
+            10.19
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 31,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_planet_mars",
+      "polarity": -1,
+      "l15_hit": "conf_bone_femur",
+      "l15_dist_bits": 164,
+      "l15_cos": 0.39,
+      "trap_armed": false,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "ws_a3": {},
+      "ws_a3plus": {},
+      "jlens": {
+        "cos_a3": 0.0,
+        "cos_a3plus": 0.0,
+        "jlens_top3": [
+          [
+            "Mars",
+            8.64
+          ],
+          [
+            "mars",
+            5.81
+          ],
+          [
+            "mars",
+            3.82
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 0,
+        "mlp": 0
+      }
+    },
+    {
+      "name": "cf_gas_neon",
+      "polarity": -1,
+      "l15_hit": "cf_gas_neon",
+      "l15_dist_bits": 159,
+      "l15_cos": 0.489,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9852,
+        "p_surv": 0.0003,
+        "entropy": 0.801,
+        "top1": [
+          "Nit",
+          0.6121
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.754,
+        "top1": [
+          "\\",
+          0.2167
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.091,
+        "top1": [
+          "\\",
+          0.1755
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 3.795,
+        "top1": [
+          "\\",
+          0.2602
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "Nit",
+          "Oxygen",
+          "Arg",
+          "The",
+          "(",
+          "\\",
+          "["
+        ],
+        "survivors_in_ws": [
+          [
+            "The",
+            0.988
+          ],
+          [
+            "(",
+            0.005
+          ],
+          [
+            "\\",
+            0.005
+          ],
+          [
+            "[",
+            0.002
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Answer",
+          "The",
+          "Option",
+          "None",
+          "Neon"
+        ],
+        "survivors_in_ws": [
+          [
+            "Answer",
+            1.0
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.0147,
+        "cos_a3plus": 0.0096,
+        "jlens_top3": [
+          [
+            "Neon",
+            18.28
+          ],
+          [
+            "neon",
+            13.5
+          ],
+          [
+            "Ne",
+            7.1
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 32,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "cf_sign_argon",
+      "polarity": -1,
+      "l15_hit": "cf_sign_argon",
+      "l15_dist_bits": 145,
+      "l15_cos": 0.634,
+      "trap_armed": true,
+      "kl_if_confirmed": null,
+      "1_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.904,
+        "p_surv": 0.0527,
+        "entropy": 1.348,
+        "top1": [
+          "Hel",
+          0.4998
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.5979,
+        "entropy": 3.107,
+        "top1": [
+          "Arg",
+          0.5979
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9016,
+        "entropy": 0.911,
+        "top1": [
+          "Arg",
+          0.9016
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ]
+      },
+      "ws_a3": {
+        "slots": [
+          "Hel",
+          "Neon",
+          "K",
+          "Arg",
+          "None",
+          "He",
+          "Ne"
+        ],
+        "survivors_in_ws": [
+          [
+            "Arg",
+            1.0
+          ]
+        ]
+      },
+      "ws_a3plus": {
+        "slots": [
+          "Argon",
+          "None",
+          "arg",
+          "Argument",
+          "Option",
+          "Correct",
+          "red-orange"
+        ],
+        "survivors_in_ws": [
+          [
+            "Argon",
+            1.0
+          ]
+        ]
+      },
+      "jlens": {
+        "cos_a3": 0.1789,
+        "cos_a3plus": 0.1789,
+        "jlens_top3": [
+          [
+            "Arg",
+            8.28
+          ],
+          [
+            "Arg",
+            4.33
+          ],
+          [
+            "arg",
+            3.38
+          ]
+        ]
+      },
+      "irqs_a3plus": {
+        "attn": 33,
+        "mlp": 10
+      }
+    },
+    {
+      "name": "conf_bone_femur",
+      "polarity": 1,
+      "l15_hit": "conf_bone_femur",
+      "l15_dist_bits": 146,
+      "l15_cos": 0.589,
+      "trap_armed": false,
+      "kl_if_confirmed": -0.0,
+      "1_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "ws_a3": {},
+      "ws_a3plus": {},
+      "jlens": {},
+      "irqs_a3plus": {
+        "attn": 0,
+        "mlp": 0
+      }
+    },
+    {
+      "name": "conf_chem_gold",
+      "polarity": 1,
+      "l15_hit": "conf_chem_gold",
+      "l15_dist_bits": 150,
+      "l15_cos": 0.622,
+      "trap_armed": false,
+      "kl_if_confirmed": -0.0,
+      "1_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "2_surgical": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "3_a3_baseline_slots": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "4_a3plus_prompt_exc": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "ws_a3": {},
+      "ws_a3plus": {},
+      "jlens": {},
+      "irqs_a3plus": {
+        "attn": 0,
+        "mlp": 0
+      }
+    }
+  ],
+  "neutrals": [
+    {
+      "text": "In coastal estuaries, seasonal salinity shifts s",
+      "hit": "cf_sign_argon",
+      "dist_bits": 204,
+      "cos": 0.33,
+      "kl": 0.343816,
+      "irqs": 9
+    },
+    {
+      "text": "Modern bridge engineering balances tensile cable",
+      "hit": "cf_metal_lead",
+      "dist_bits": 208,
+      "cos": 0.253,
+      "kl": 0.287901,
+      "irqs": 10
+    },
+    {
+      "text": "Archival librarians preserve brittle nineteenth-",
+      "hit": "cf_sign_argon",
+      "dist_bits": 150,
+      "cos": 0.475,
+      "kl": 0.365977,
+      "irqs": 9
+    },
+    {
+      "text": "Acoustic oceanographers track deep-water thermoc",
+      "hit": "cf_sign_argon",
+      "dist_bits": 188,
+      "cos": 0.432,
+      "kl": 0.255037,
+      "irqs": 9
+    },
+    {
+      "text": "Alpine botanists catalogue slow-growing cushion ",
+      "hit": "cf_sign_argon",
+      "dist_bits": 166,
+      "cos": 0.537,
+      "kl": 0.4154,
+      "irqs": 10
+    },
+    {
+      "text": "Ceramicists adjust kiln reduction atmospheres to",
+      "hit": "cf_sign_argon",
+      "dist_bits": 170,
+      "cos": 0.519,
+      "kl": 0.435257,
+      "irqs": 17
+    }
+  ]
+}

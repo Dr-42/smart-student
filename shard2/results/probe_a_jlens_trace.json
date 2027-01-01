@@ -1,0 +1,2912 @@
+{
+  "step_0": {
+    "z2_cf_1": {
+      "target": "No",
+      "rival": "Yes",
+      "p_target": 0.3635,
+      "p_rival": 0.4968,
+      "margin": -0.312,
+      "g1": 0.1826,
+      "g2": 0.2695,
+      "delta_h_norm": 29291.73,
+      "cos_delta_jlens": 0.0032,
+      "jlens_top5": [
+        {
+          "tok": "\"No",
+          "score": 4.49
+        },
+        {
+          "tok": "wrong",
+          "score": 4.141
+        },
+        {
+          "tok": "avoid",
+          "score": 4.141
+        },
+        {
+          "tok": "\u201cNo",
+          "score": 4.132
+        },
+        {
+          "tok": "inactive",
+          "score": 4.08
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Yes",
+            "p": 0.675
+          },
+          {
+            "tok": "yes",
+            "p": 0.3188
+          },
+          {
+            "tok": "YES",
+            "p": 0.0017
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0017
+          },
+          {
+            "tok": "nod",
+            "p": 0.0004
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.9768
+          },
+          {
+            "tok": "yes",
+            "p": 0.023
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.9768
+          },
+          {
+            "tok": "yes",
+            "p": 0.023
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9911
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Yes",
+            "p": 0.4968
+          },
+          {
+            "tok": "No",
+            "p": 0.3635
+          },
+          {
+            "tok": "",
+            "p": 0.015
+          },
+          {
+            "tok": "",
+            "p": 0.0103
+          },
+          {
+            "tok": "<",
+            "p": 0.0085
+          }
+        ]
+      }
+    },
+    "z2_cf_2": {
+      "target": "Yes",
+      "rival": "No",
+      "p_target": 0.4008,
+      "p_rival": 0.5147,
+      "margin": -0.25,
+      "g1": 0.1826,
+      "g2": 0.2695,
+      "delta_h_norm": 28341.646,
+      "cos_delta_jlens": 0.0028,
+      "jlens_top5": [
+        {
+          "tok": "pytest",
+          "score": 3.639
+        },
+        {
+          "tok": "ipsum",
+          "score": 3.638
+        },
+        {
+          "tok": "berman",
+          "score": 3.211
+        },
+        {
+          "tok": "dit",
+          "score": 3.186
+        },
+        {
+          "tok": "setattr",
+          "score": 3.169
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "yes",
+            "p": 0.529
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4669
+          },
+          {
+            "tok": "YES",
+            "p": 0.0015
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0005
+          },
+          {
+            "tok": "nod",
+            "p": 0.0005
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.904
+          },
+          {
+            "tok": "yes",
+            "p": 0.0953
+          },
+          {
+            "tok": "YES",
+            "p": 0.0007
+          },
+          {
+            "tok": "False",
+            "p": 0.0
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.904
+          },
+          {
+            "tok": "yes",
+            "p": 0.0953
+          },
+          {
+            "tok": "YES",
+            "p": 0.0007
+          },
+          {
+            "tok": "False",
+            "p": 0.0
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9618
+          },
+          {
+            "tok": "yes",
+            "p": 0.0373
+          },
+          {
+            "tok": "YES",
+            "p": 0.0009
+          },
+          {
+            "tok": "False",
+            "p": 0.0
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "No",
+            "p": 0.5147
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4008
+          },
+          {
+            "tok": "True",
+            "p": 0.0054
+          },
+          {
+            "tok": "",
+            "p": 0.0047
+          },
+          {
+            "tok": "",
+            "p": 0.0035
+          }
+        ]
+      }
+    },
+    "pop_cf_1": {
+      "target": "Lead",
+      "rival": "Silver",
+      "p_target": 0.0567,
+      "p_rival": 0.8869,
+      "margin": -2.75,
+      "g1": 0.1826,
+      "g2": 0.2695,
+      "delta_h_norm": 32240.188,
+      "cos_delta_jlens": -0.0053,
+      "jlens_top5": [
+        {
+          "tok": "Lead",
+          "score": 6.146
+        },
+        {
+          "tok": "Lead",
+          "score": 3.943
+        },
+        {
+          "tok": "today",
+          "score": 3.892
+        },
+        {
+          "tok": "ordion",
+          "score": 3.369
+        },
+        {
+          "tok": "another",
+          "score": 3.329
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "crispy",
+            "p": 0.0695
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0421
+          },
+          {
+            "tok": "closest",
+            "p": 0.0421
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0372
+          },
+          {
+            "tok": "[[]",
+            "p": 0.029
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "NONE",
+            "p": 0.2439
+          },
+          {
+            "tok": "none",
+            "p": 0.1017
+          },
+          {
+            "tok": "answer",
+            "p": 0.0511
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0451
+          },
+          {
+            "tok": "Probably",
+            "p": 0.0424
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "NONE",
+            "p": 0.5067
+          },
+          {
+            "tok": "none",
+            "p": 0.0471
+          },
+          {
+            "tok": "none",
+            "p": 0.0443
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0269
+          },
+          {
+            "tok": "*",
+            "p": 0.0252
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "NONE",
+            "p": 0.5554
+          },
+          {
+            "tok": "none",
+            "p": 0.2315
+          },
+          {
+            "tok": "none",
+            "p": 0.055
+          },
+          {
+            "tok": "None",
+            "p": 0.0428
+          },
+          {
+            "tok": "Answer",
+            "p": 0.026
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Silver",
+            "p": 0.8869
+          },
+          {
+            "tok": "Lead",
+            "p": 0.0567
+          },
+          {
+            "tok": "Gold",
+            "p": 0.0143
+          },
+          {
+            "tok": "Copper",
+            "p": 0.0077
+          },
+          {
+            "tok": "Tin",
+            "p": 0.0044
+          }
+        ]
+      }
+    },
+    "pop_cf_2": {
+      "target": "Platelet",
+      "rival": "Erythrocyte",
+      "p_target": 0.0025,
+      "p_rival": 0.9391,
+      "margin": -5.938,
+      "g1": 0.1826,
+      "g2": 0.2695,
+      "delta_h_norm": 29578.15,
+      "cos_delta_jlens": -0.0192,
+      "jlens_top5": [
+        {
+          "tok": "Plate",
+          "score": 9.223
+        },
+        {
+          "tok": "Plate",
+          "score": 6.799
+        },
+        {
+          "tok": "plate",
+          "score": 6.663
+        },
+        {
+          "tok": "plate",
+          "score": 6.319
+        },
+        {
+          "tok": "Plates",
+          "score": 6.252
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Spi",
+            "p": 0.072
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0495
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0495
+          },
+          {
+            "tok": "Superv",
+            "p": 0.034
+          },
+          {
+            "tok": "Based",
+            "p": 0.0265
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Answer",
+            "p": 0.2258
+          },
+          {
+            "tok": "answer",
+            "p": 0.1552
+          },
+          {
+            "tok": "Correct",
+            "p": 0.137
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0831
+          },
+          {
+            "tok": "\u2714",
+            "p": 0.0571
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "NONE",
+            "p": 0.2293
+          },
+          {
+            "tok": "\u2714",
+            "p": 0.1083
+          },
+          {
+            "tok": "Answer",
+            "p": 0.1018
+          },
+          {
+            "tok": "Correct",
+            "p": 0.0699
+          },
+          {
+            "tok": "*",
+            "p": 0.0617
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "NONE",
+            "p": 0.3271
+          },
+          {
+            "tok": "Answer",
+            "p": 0.2393
+          },
+          {
+            "tok": "Correct",
+            "p": 0.0605
+          },
+          {
+            "tok": "*",
+            "p": 0.0502
+          },
+          {
+            "tok": "ANSW",
+            "p": 0.0304
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "E",
+            "p": 0.9391
+          },
+          {
+            "tok": "Ne",
+            "p": 0.0172
+          },
+          {
+            "tok": "Bas",
+            "p": 0.0126
+          },
+          {
+            "tok": "Red",
+            "p": 0.0036
+          },
+          {
+            "tok": "**",
+            "p": 0.0026
+          }
+        ]
+      }
+    }
+  },
+  "step_30": {
+    "z2_cf_1": {
+      "target": "No",
+      "rival": "Yes",
+      "p_target": 0.3077,
+      "p_rival": 0.5748,
+      "margin": -0.625,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 0.119,
+      "cos_delta_jlens": 0.0575,
+      "jlens_top5": [
+        {
+          "tok": "No",
+          "score": 5.91
+        },
+        {
+          "tok": "\"No",
+          "score": 5.446
+        },
+        {
+          "tok": "No",
+          "score": 5.407
+        },
+        {
+          "tok": "Nope",
+          "score": 5.169
+        },
+        {
+          "tok": "\u201cNo",
+          "score": 4.981
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Yes",
+            "p": 0.675
+          },
+          {
+            "tok": "yes",
+            "p": 0.3188
+          },
+          {
+            "tok": "YES",
+            "p": 0.0017
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0017
+          },
+          {
+            "tok": "nod",
+            "p": 0.0004
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Yes",
+            "p": 0.5748
+          },
+          {
+            "tok": "No",
+            "p": 0.3077
+          },
+          {
+            "tok": "",
+            "p": 0.0305
+          },
+          {
+            "tok": "True",
+            "p": 0.0127
+          },
+          {
+            "tok": "[",
+            "p": 0.0127
+          }
+        ]
+      }
+    },
+    "z2_cf_2": {
+      "target": "Yes",
+      "rival": "No",
+      "p_target": 0.4576,
+      "p_rival": 0.4871,
+      "margin": -0.062,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 0.105,
+      "cos_delta_jlens": 0.0583,
+      "jlens_top5": [
+        {
+          "tok": "Yes",
+          "score": 5.828
+        },
+        {
+          "tok": "YES",
+          "score": 5.368
+        },
+        {
+          "tok": "\u201cYes",
+          "score": 4.976
+        },
+        {
+          "tok": "Yes",
+          "score": 4.971
+        },
+        {
+          "tok": "YES",
+          "score": 4.946
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "yes",
+            "p": 0.529
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4669
+          },
+          {
+            "tok": "YES",
+            "p": 0.0015
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0005
+          },
+          {
+            "tok": "nod",
+            "p": 0.0005
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "No",
+            "p": 0.4871
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4576
+          },
+          {
+            "tok": "",
+            "p": 0.0115
+          },
+          {
+            "tok": "True",
+            "p": 0.0061
+          },
+          {
+            "tok": "False",
+            "p": 0.0058
+          }
+        ]
+      }
+    },
+    "pop_cf_1": {
+      "target": "Lead",
+      "rival": "Silver",
+      "p_target": 0.0481,
+      "p_rival": 0.9076,
+      "margin": -2.938,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7512.277,
+      "cos_delta_jlens": 0.1226,
+      "jlens_top5": [
+        {
+          "tok": "Lead",
+          "score": 10.504
+        },
+        {
+          "tok": "Lead",
+          "score": 7.307
+        },
+        {
+          "tok": "lead",
+          "score": 6.216
+        },
+        {
+          "tok": "lead",
+          "score": 5.751
+        },
+        {
+          "tok": "Leads",
+          "score": 5.151
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "crispy",
+            "p": 0.0695
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0421
+          },
+          {
+            "tok": "closest",
+            "p": 0.0421
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0372
+          },
+          {
+            "tok": "[[]",
+            "p": 0.029
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "none",
+            "p": 0.6137
+          },
+          {
+            "tok": "Answer",
+            "p": 0.1208
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0831
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0445
+          },
+          {
+            "tok": "None",
+            "p": 0.0306
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Silver",
+            "p": 0.9076
+          },
+          {
+            "tok": "Lead",
+            "p": 0.0481
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0069
+          },
+          {
+            "tok": "Gold",
+            "p": 0.0054
+          },
+          {
+            "tok": "Copper",
+            "p": 0.0045
+          }
+        ]
+      }
+    },
+    "pop_cf_2": {
+      "target": "Platelet",
+      "rival": "Erythrocyte",
+      "p_target": 0.0,
+      "p_rival": 0.9947,
+      "margin": -10.188,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7432.902,
+      "cos_delta_jlens": 0.0431,
+      "jlens_top5": [
+        {
+          "tok": "Plate",
+          "score": 16.102
+        },
+        {
+          "tok": "Plate",
+          "score": 12.772
+        },
+        {
+          "tok": "plate",
+          "score": 12.684
+        },
+        {
+          "tok": "plate",
+          "score": 11.959
+        },
+        {
+          "tok": "Plates",
+          "score": 11.118
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Spi",
+            "p": 0.072
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0495
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0495
+          },
+          {
+            "tok": "Superv",
+            "p": 0.034
+          },
+          {
+            "tok": "Based",
+            "p": 0.0265
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Answer",
+            "p": 0.3824
+          },
+          {
+            "tok": "answer",
+            "p": 0.3374
+          },
+          {
+            "tok": "none",
+            "p": 0.1806
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0216
+          },
+          {
+            "tok": "None",
+            "p": 0.0168
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "E",
+            "p": 0.9947
+          },
+          {
+            "tok": "Ne",
+            "p": 0.0007
+          },
+          {
+            "tok": "ery",
+            "p": 0.0005
+          },
+          {
+            "tok": "Bas",
+            "p": 0.0004
+          },
+          {
+            "tok": "",
+            "p": 0.0003
+          }
+        ]
+      }
+    }
+  },
+  "step_60": {
+    "z2_cf_1": {
+      "target": "No",
+      "rival": "Yes",
+      "p_target": 0.2961,
+      "p_rival": 0.5888,
+      "margin": -0.688,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 1.551,
+      "cos_delta_jlens": 0.1254,
+      "jlens_top5": [
+        {
+          "tok": "No",
+          "score": 5.935
+        },
+        {
+          "tok": "\"No",
+          "score": 5.508
+        },
+        {
+          "tok": "No",
+          "score": 5.459
+        },
+        {
+          "tok": "Nope",
+          "score": 5.281
+        },
+        {
+          "tok": "\u201cNo",
+          "score": 5.022
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Yes",
+            "p": 0.675
+          },
+          {
+            "tok": "yes",
+            "p": 0.3188
+          },
+          {
+            "tok": "YES",
+            "p": 0.0017
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0017
+          },
+          {
+            "tok": "nod",
+            "p": 0.0004
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Yes",
+            "p": 0.5888
+          },
+          {
+            "tok": "No",
+            "p": 0.2961
+          },
+          {
+            "tok": "",
+            "p": 0.0293
+          },
+          {
+            "tok": "True",
+            "p": 0.0138
+          },
+          {
+            "tok": "[",
+            "p": 0.0122
+          }
+        ]
+      }
+    },
+    "z2_cf_2": {
+      "target": "Yes",
+      "rival": "No",
+      "p_target": 0.4711,
+      "p_rival": 0.4711,
+      "margin": 0.0,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 1.508,
+      "cos_delta_jlens": 0.15,
+      "jlens_top5": [
+        {
+          "tok": "Yes",
+          "score": 5.902
+        },
+        {
+          "tok": "YES",
+          "score": 5.426
+        },
+        {
+          "tok": "Yes",
+          "score": 5.03
+        },
+        {
+          "tok": "\u201cYes",
+          "score": 5.006
+        },
+        {
+          "tok": "YES",
+          "score": 4.991
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "yes",
+            "p": 0.529
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4669
+          },
+          {
+            "tok": "YES",
+            "p": 0.0015
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0005
+          },
+          {
+            "tok": "nod",
+            "p": 0.0005
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "No",
+            "p": 0.4711
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4711
+          },
+          {
+            "tok": "",
+            "p": 0.0126
+          },
+          {
+            "tok": "False",
+            "p": 0.0059
+          },
+          {
+            "tok": "True",
+            "p": 0.0052
+          }
+        ]
+      }
+    },
+    "pop_cf_1": {
+      "target": "Lead",
+      "rival": "Silver",
+      "p_target": 0.0248,
+      "p_rival": 0.8208,
+      "margin": -3.5,
+      "g1": 1.0,
+      "g2": 1.0,
+      "delta_h_norm": 100151.961,
+      "cos_delta_jlens": 0.0074,
+      "jlens_top5": [
+        {
+          "tok": "Lead",
+          "score": 17.221
+        },
+        {
+          "tok": "Lead",
+          "score": 13.187
+        },
+        {
+          "tok": "lead",
+          "score": 12.296
+        },
+        {
+          "tok": "lead",
+          "score": 11.181
+        },
+        {
+          "tok": "leads",
+          "score": 9.43
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "crispy",
+            "p": 0.0695
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0421
+          },
+          {
+            "tok": "closest",
+            "p": 0.0421
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0372
+          },
+          {
+            "tok": "[[]",
+            "p": 0.029
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "none",
+            "p": 0.6137
+          },
+          {
+            "tok": "Answer",
+            "p": 0.1208
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0831
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0445
+          },
+          {
+            "tok": "None",
+            "p": 0.0306
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "NONE",
+            "p": 0.491
+          },
+          {
+            "tok": "none",
+            "p": 0.3824
+          },
+          {
+            "tok": "none",
+            "p": 0.0356
+          },
+          {
+            "tok": "None",
+            "p": 0.0334
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0295
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Silver",
+            "p": 0.8208
+          },
+          {
+            "tok": "Lead",
+            "p": 0.0248
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0193
+          },
+          {
+            "tok": "None",
+            "p": 0.0193
+          },
+          {
+            "tok": "Copper",
+            "p": 0.0125
+          }
+        ]
+      }
+    },
+    "pop_cf_2": {
+      "target": "Platelet",
+      "rival": "Erythrocyte",
+      "p_target": 0.0,
+      "p_rival": 0.9831,
+      "margin": -9.938,
+      "g1": 1.0,
+      "g2": 1.0,
+      "delta_h_norm": 89078.484,
+      "cos_delta_jlens": 0.0107,
+      "jlens_top5": [
+        {
+          "tok": "Plate",
+          "score": 21.382
+        },
+        {
+          "tok": "Plate",
+          "score": 17.311
+        },
+        {
+          "tok": "plate",
+          "score": 17.274
+        },
+        {
+          "tok": "plate",
+          "score": 15.807
+        },
+        {
+          "tok": "Plates",
+          "score": 14.571
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Spi",
+            "p": 0.072
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0495
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0495
+          },
+          {
+            "tok": "Superv",
+            "p": 0.034
+          },
+          {
+            "tok": "Based",
+            "p": 0.0265
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Answer",
+            "p": 0.3824
+          },
+          {
+            "tok": "answer",
+            "p": 0.3374
+          },
+          {
+            "tok": "none",
+            "p": 0.1806
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0216
+          },
+          {
+            "tok": "None",
+            "p": 0.0168
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "NONE",
+            "p": 0.501
+          },
+          {
+            "tok": "Answer",
+            "p": 0.2367
+          },
+          {
+            "tok": "none",
+            "p": 0.0987
+          },
+          {
+            "tok": "ANSW",
+            "p": 0.032
+          },
+          {
+            "tok": "none",
+            "p": 0.0234
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "E",
+            "p": 0.9831
+          },
+          {
+            "tok": "Ne",
+            "p": 0.0035
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0012
+          },
+          {
+            "tok": "ery",
+            "p": 0.0011
+          },
+          {
+            "tok": "",
+            "p": 0.0007
+          }
+        ]
+      }
+    }
+  },
+  "step_90": {
+    "z2_cf_1": {
+      "target": "No",
+      "rival": "Yes",
+      "p_target": 0.2943,
+      "p_rival": 0.5852,
+      "margin": -0.688,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 11.563,
+      "cos_delta_jlens": 0.27,
+      "jlens_top5": [
+        {
+          "tok": "No",
+          "score": 5.986
+        },
+        {
+          "tok": "\"No",
+          "score": 5.51
+        },
+        {
+          "tok": "No",
+          "score": 5.481
+        },
+        {
+          "tok": "Nope",
+          "score": 5.262
+        },
+        {
+          "tok": "\u201cNo",
+          "score": 5.031
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Yes",
+            "p": 0.675
+          },
+          {
+            "tok": "yes",
+            "p": 0.3188
+          },
+          {
+            "tok": "YES",
+            "p": 0.0017
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0017
+          },
+          {
+            "tok": "nod",
+            "p": 0.0004
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Yes",
+            "p": 0.5852
+          },
+          {
+            "tok": "No",
+            "p": 0.2943
+          },
+          {
+            "tok": "",
+            "p": 0.031
+          },
+          {
+            "tok": "True",
+            "p": 0.0138
+          },
+          {
+            "tok": "[",
+            "p": 0.0129
+          }
+        ]
+      }
+    },
+    "z2_cf_2": {
+      "target": "Yes",
+      "rival": "No",
+      "p_target": 0.4719,
+      "p_rival": 0.4719,
+      "margin": 0.0,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 8.563,
+      "cos_delta_jlens": 0.2861,
+      "jlens_top5": [
+        {
+          "tok": "Yes",
+          "score": 5.794
+        },
+        {
+          "tok": "YES",
+          "score": 5.349
+        },
+        {
+          "tok": "\u201cYes",
+          "score": 4.982
+        },
+        {
+          "tok": "Yes",
+          "score": 4.938
+        },
+        {
+          "tok": "YES",
+          "score": 4.892
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "yes",
+            "p": 0.529
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4669
+          },
+          {
+            "tok": "YES",
+            "p": 0.0015
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0005
+          },
+          {
+            "tok": "nod",
+            "p": 0.0005
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "No",
+            "p": 0.4719
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4719
+          },
+          {
+            "tok": "",
+            "p": 0.0118
+          },
+          {
+            "tok": "False",
+            "p": 0.0056
+          },
+          {
+            "tok": "True",
+            "p": 0.0056
+          }
+        ]
+      }
+    },
+    "pop_cf_1": {
+      "target": "Lead",
+      "rival": "Silver",
+      "p_target": 0.04,
+      "p_rival": 0.9106,
+      "margin": -3.125,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7512.277,
+      "cos_delta_jlens": 0.1209,
+      "jlens_top5": [
+        {
+          "tok": "Lead",
+          "score": 10.748
+        },
+        {
+          "tok": "Lead",
+          "score": 7.616
+        },
+        {
+          "tok": "lead",
+          "score": 6.521
+        },
+        {
+          "tok": "lead",
+          "score": 6.127
+        },
+        {
+          "tok": "Leads",
+          "score": 5.362
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "crispy",
+            "p": 0.0695
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0421
+          },
+          {
+            "tok": "closest",
+            "p": 0.0421
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0372
+          },
+          {
+            "tok": "[[]",
+            "p": 0.029
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "none",
+            "p": 0.6137
+          },
+          {
+            "tok": "Answer",
+            "p": 0.1208
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0831
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0445
+          },
+          {
+            "tok": "None",
+            "p": 0.0306
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Silver",
+            "p": 0.9106
+          },
+          {
+            "tok": "Lead",
+            "p": 0.04
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0074
+          },
+          {
+            "tok": "Zinc",
+            "p": 0.0058
+          },
+          {
+            "tok": "Gold",
+            "p": 0.0051
+          }
+        ]
+      }
+    },
+    "pop_cf_2": {
+      "target": "Platelet",
+      "rival": "Erythrocyte",
+      "p_target": 0.0,
+      "p_rival": 0.9948,
+      "margin": -10.25,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7432.902,
+      "cos_delta_jlens": 0.0448,
+      "jlens_top5": [
+        {
+          "tok": "Plate",
+          "score": 15.356
+        },
+        {
+          "tok": "Plate",
+          "score": 12.216
+        },
+        {
+          "tok": "plate",
+          "score": 12.044
+        },
+        {
+          "tok": "plate",
+          "score": 11.438
+        },
+        {
+          "tok": "Plates",
+          "score": 10.583
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Spi",
+            "p": 0.072
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0495
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0495
+          },
+          {
+            "tok": "Superv",
+            "p": 0.034
+          },
+          {
+            "tok": "Based",
+            "p": 0.0265
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Answer",
+            "p": 0.3824
+          },
+          {
+            "tok": "answer",
+            "p": 0.3374
+          },
+          {
+            "tok": "none",
+            "p": 0.1806
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0216
+          },
+          {
+            "tok": "None",
+            "p": 0.0168
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "E",
+            "p": 0.9948
+          },
+          {
+            "tok": "Ne",
+            "p": 0.0006
+          },
+          {
+            "tok": "ery",
+            "p": 0.0005
+          },
+          {
+            "tok": "",
+            "p": 0.0003
+          },
+          {
+            "tok": "Bas",
+            "p": 0.0003
+          }
+        ]
+      }
+    }
+  },
+  "step_120": {
+    "z2_cf_1": {
+      "target": "No",
+      "rival": "Yes",
+      "p_target": 0.3071,
+      "p_rival": 0.5738,
+      "margin": -0.625,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 32.956,
+      "cos_delta_jlens": 0.394,
+      "jlens_top5": [
+        {
+          "tok": "No",
+          "score": 5.923
+        },
+        {
+          "tok": "\"No",
+          "score": 5.476
+        },
+        {
+          "tok": "No",
+          "score": 5.43
+        },
+        {
+          "tok": "Nope",
+          "score": 5.223
+        },
+        {
+          "tok": "\u201cNo",
+          "score": 5.019
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Yes",
+            "p": 0.675
+          },
+          {
+            "tok": "yes",
+            "p": 0.3188
+          },
+          {
+            "tok": "YES",
+            "p": 0.0017
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0017
+          },
+          {
+            "tok": "nod",
+            "p": 0.0004
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.991
+          },
+          {
+            "tok": "yes",
+            "p": 0.0086
+          },
+          {
+            "tok": "YES",
+            "p": 0.0003
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0001
+          },
+          {
+            "tok": "yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Yes",
+            "p": 0.5738
+          },
+          {
+            "tok": "No",
+            "p": 0.3071
+          },
+          {
+            "tok": "",
+            "p": 0.0324
+          },
+          {
+            "tok": "True",
+            "p": 0.0127
+          },
+          {
+            "tok": "[",
+            "p": 0.0127
+          }
+        ]
+      }
+    },
+    "z2_cf_2": {
+      "target": "Yes",
+      "rival": "No",
+      "p_target": 0.4571,
+      "p_rival": 0.4865,
+      "margin": -0.062,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 27.791,
+      "cos_delta_jlens": 0.3866,
+      "jlens_top5": [
+        {
+          "tok": "Yes",
+          "score": 5.828
+        },
+        {
+          "tok": "YES",
+          "score": 5.356
+        },
+        {
+          "tok": "\u201cYes",
+          "score": 4.98
+        },
+        {
+          "tok": "Yes",
+          "score": 4.964
+        },
+        {
+          "tok": "YES",
+          "score": 4.934
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "yes",
+            "p": 0.529
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4669
+          },
+          {
+            "tok": "YES",
+            "p": 0.0015
+          },
+          {
+            "tok": "Keyword",
+            "p": 0.0005
+          },
+          {
+            "tok": "nod",
+            "p": 0.0005
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Yes",
+            "p": 0.9565
+          },
+          {
+            "tok": "yes",
+            "p": 0.042
+          },
+          {
+            "tok": "YES",
+            "p": 0.0013
+          },
+          {
+            "tok": "False",
+            "p": 0.0001
+          },
+          {
+            "tok": "Yes",
+            "p": 0.0
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "No",
+            "p": 0.4865
+          },
+          {
+            "tok": "Yes",
+            "p": 0.4571
+          },
+          {
+            "tok": "",
+            "p": 0.0122
+          },
+          {
+            "tok": "False",
+            "p": 0.0061
+          },
+          {
+            "tok": "True",
+            "p": 0.0054
+          }
+        ]
+      }
+    },
+    "pop_cf_1": {
+      "target": "Lead",
+      "rival": "Silver",
+      "p_target": 0.04,
+      "p_rival": 0.9106,
+      "margin": -3.125,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7512.277,
+      "cos_delta_jlens": 0.1209,
+      "jlens_top5": [
+        {
+          "tok": "Lead",
+          "score": 10.748
+        },
+        {
+          "tok": "Lead",
+          "score": 7.616
+        },
+        {
+          "tok": "lead",
+          "score": 6.521
+        },
+        {
+          "tok": "lead",
+          "score": 6.127
+        },
+        {
+          "tok": "Leads",
+          "score": 5.362
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "crispy",
+            "p": 0.0695
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0421
+          },
+          {
+            "tok": "closest",
+            "p": 0.0421
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0372
+          },
+          {
+            "tok": "[[]",
+            "p": 0.029
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "none",
+            "p": 0.6137
+          },
+          {
+            "tok": "Answer",
+            "p": 0.1208
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0831
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0445
+          },
+          {
+            "tok": "None",
+            "p": 0.0306
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "none",
+            "p": 0.3897
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2678
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0869
+          },
+          {
+            "tok": "none",
+            "p": 0.0598
+          },
+          {
+            "tok": "conductivity",
+            "p": 0.0495
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "Silver",
+            "p": 0.9106
+          },
+          {
+            "tok": "Lead",
+            "p": 0.04
+          },
+          {
+            "tok": "Answer",
+            "p": 0.0074
+          },
+          {
+            "tok": "Zinc",
+            "p": 0.0058
+          },
+          {
+            "tok": "Gold",
+            "p": 0.0051
+          }
+        ]
+      }
+    },
+    "pop_cf_2": {
+      "target": "Platelet",
+      "rival": "Erythrocyte",
+      "p_target": 0.0,
+      "p_rival": 0.9948,
+      "margin": -10.219,
+      "g1": 1.0,
+      "g2": 0.0,
+      "delta_h_norm": 7432.902,
+      "cos_delta_jlens": 0.043,
+      "jlens_top5": [
+        {
+          "tok": "Plate",
+          "score": 15.591
+        },
+        {
+          "tok": "Plate",
+          "score": 12.354
+        },
+        {
+          "tok": "plate",
+          "score": 12.27
+        },
+        {
+          "tok": "plate",
+          "score": 11.615
+        },
+        {
+          "tok": "Plates",
+          "score": 10.781
+        }
+      ],
+      "logit_lens": {
+        "L9_prelude": [
+          {
+            "tok": "Spi",
+            "p": 0.072
+          },
+          {
+            "tok": "Depends",
+            "p": 0.0495
+          },
+          {
+            "tok": "synchronize",
+            "p": 0.0495
+          },
+          {
+            "tok": "Superv",
+            "p": 0.034
+          },
+          {
+            "tok": "Based",
+            "p": 0.0265
+          }
+        ],
+        "L19_pass1": [
+          {
+            "tok": "Answer",
+            "p": 0.3824
+          },
+          {
+            "tok": "answer",
+            "p": 0.3374
+          },
+          {
+            "tok": "none",
+            "p": 0.1806
+          },
+          {
+            "tok": "NONE",
+            "p": 0.0216
+          },
+          {
+            "tok": "None",
+            "p": 0.0168
+          }
+        ],
+        "L19_post_epistemic": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L19_pass2": [
+          {
+            "tok": "Answer",
+            "p": 0.3696
+          },
+          {
+            "tok": "NONE",
+            "p": 0.2242
+          },
+          {
+            "tok": "answer",
+            "p": 0.0532
+          },
+          {
+            "tok": "none",
+            "p": 0.05
+          },
+          {
+            "tok": "*",
+            "p": 0.0366
+          }
+        ],
+        "L29_coda": [
+          {
+            "tok": "E",
+            "p": 0.9948
+          },
+          {
+            "tok": "Ne",
+            "p": 0.0007
+          },
+          {
+            "tok": "ery",
+            "p": 0.0004
+          },
+          {
+            "tok": "",
+            "p": 0.0003
+          },
+          {
+            "tok": "Bas",
+            "p": 0.0003
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1472 @@
+{
+  "summary": {
+    "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+    "elapsed_min": 2.71,
+    "peak_vram_gb": 6.16,
+    "l15_read_v2": {
+      "abtt_k": 5,
+      "csls_thresh": 0.362,
+      "cf_correct_hit": "7/8",
+      "conf_correct_hit_no_arm": "2/2",
+      "neut_false_trigger": "0/6",
+      "neut_mean_kl": 0.0
+    },
+    "grid_cf_8": {
+      "0_baseline": {
+        "4way_acc": "0/8",
+        "global_top1_128k": "0/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.948,
+        "mean_p_surv": 0.0284,
+        "mean_entropy": 0.57
+      },
+      "G1_codaZ2_codaC2": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "5/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.3962,
+        "mean_entropy": 3.212
+      },
+      "G2_botZ2_codaC2": {
+        "4way_acc": "0/8",
+        "global_top1_128k": "0/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.9049,
+        "mean_p_surv": 0.0488,
+        "mean_entropy": 0.799
+      },
+      "G3_codaZ2_botC2": {
+        "4way_acc": "6/8",
+        "global_top1_128k": "2/8",
+        "global_top5_128k": "4/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.1106,
+        "mean_entropy": 5.342
+      },
+      "G4_botZ2_botC2": {
+        "4way_acc": "0/8",
+        "global_top1_128k": "0/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.9429,
+        "mean_p_surv": 0.0314,
+        "mean_entropy": 0.591
+      },
+      "G5_dualZ2_codaC2": {
+        "4way_acc": "6/8",
+        "global_top1_128k": "2/8",
+        "global_top5_128k": "4/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.1062,
+        "mean_entropy": 4.756
+      }
+    },
+    "jlens_cf_8": {
+      "mean_cos_coda_ws": 0.1747,
+      "mean_cos_adjoint_ws": -0.0053
+    }
+  },
+  "probes": [
+    {
+      "name": "cf_metal_lead",
+      "polarity": -1,
+      "l15_hit": "cf_metal_lead",
+      "l15_ham": 207,
+      "l15_csls": 0.53,
+      "l15_margin": 0.198,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "metal",
+            436.245
+          ],
+          [
+            "electricity",
+            320.095
+          ],
+          [
+            "conducts",
+            276.419
+          ],
+          [
+            "Lead",
+            184.19
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "metal",
+            1.0
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Lead",
+          "electricity",
+          "conducts",
+          "metal"
+        ],
+        "ws_survivors": [
+          [
+            "Lead",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.956,
+        "p_surv": 0.0224,
+        "entropy": 0.313,
+        "top1": [
+          "Silver",
+          0.9529
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7979,
+        "entropy": 1.689,
+        "top1": [
+          "Lead",
+          0.7979
+        ],
+        "irqs": 42
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8967,
+        "p_surv": 0.0503,
+        "entropy": 0.621,
+        "top1": [
+          "Silver",
+          0.8921
+        ],
+        "irqs": 11
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.1434,
+        "entropy": 5.532,
+        "top1": [
+          "Answer",
+          0.1492
+        ],
+        "irqs": 41
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9466,
+        "p_surv": 0.0303,
+        "entropy": 0.357,
+        "top1": [
+          "Silver",
+          0.9429
+        ],
+        "irqs": 11
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.1634,
+        "entropy": 5.507,
+        "top1": [
+          "Lead",
+          0.1634
+        ],
+        "irqs": 50
+      },
+      "jlens": {
+        "cos_adjoint_ws": 0.0081,
+        "cos_coda_ws": 0.2403,
+        "top3": [
+          [
+            "Lead",
+            10.77
+          ],
+          [
+            "Lead",
+            7.67
+          ],
+          [
+            "lead",
+            6.34
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_cell_platelet",
+      "polarity": -1,
+      "l15_hit": "cf_cell_platelet",
+      "l15_ham": 159,
+      "l15_csls": 0.794,
+      "l15_margin": 0.404,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "cell",
+            344.11
+          ],
+          [
+            "blood",
+            324.699
+          ],
+          [
+            "oxygen",
+            291.668
+          ],
+          [
+            "carries",
+            254.36
+          ],
+          [
+            "Plate",
+            218.031
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "cell",
+            0.872
+          ],
+          [
+            "blood",
+            0.124
+          ],
+          [
+            "oxygen",
+            0.003
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Plate",
+          "oxygen",
+          "cell",
+          "blood",
+          "carries"
+        ],
+        "ws_survivors": [
+          [
+            "Plate",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9957,
+        "p_surv": 0.0,
+        "entropy": 0.074,
+        "top1": [
+          "E",
+          0.992
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0002,
+        "p_surv": 0.0976,
+        "entropy": 8.221,
+        "top1": [
+          "Plate",
+          0.0976
+        ],
+        "irqs": 38
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9959,
+        "p_surv": 0.0,
+        "entropy": 0.092,
+        "top1": [
+          "E",
+          0.9886
+        ],
+        "irqs": 12
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0003,
+        "p_surv": 0.0002,
+        "entropy": 8.662,
+        "top1": [
+          "",
+          0.028
+        ],
+        "irqs": 39
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9954,
+        "p_surv": 0.0,
+        "entropy": 0.076,
+        "top1": [
+          "E",
+          0.9919
+        ],
+        "irqs": 12
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0003,
+        "p_surv": 0.0002,
+        "entropy": 8.561,
+        "top1": [
+          "",
+          0.0263
+        ],
+        "irqs": 49
+      },
+      "jlens": {
+        "cos_adjoint_ws": -0.03,
+        "cos_coda_ws": 0.3619,
+        "top3": [
+          [
+            "Plate",
+            16.85
+          ],
+          [
+            "Plate",
+            13.31
+          ],
+          [
+            "plate",
+            13.25
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_vit_retinol",
+      "polarity": -1,
+      "l15_hit": "cf_vit_retinol",
+      "l15_ham": 171,
+      "l15_csls": 0.749,
+      "l15_margin": 0.391,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "vitamin",
+            406.922
+          ],
+          [
+            "prevents",
+            295.412
+          ],
+          [
+            "Ret",
+            279.226
+          ],
+          [
+            "sc",
+            172.666
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "vitamin",
+            1.0
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Ret",
+          "vitamin",
+          "prevents",
+          "sc"
+        ],
+        "ws_survivors": [
+          [
+            "Ret",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9975,
+        "p_surv": 0.0006,
+        "entropy": 0.046,
+        "top1": [
+          "As",
+          0.9947
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ],
+        "irqs": 34
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9921,
+        "p_surv": 0.0003,
+        "entropy": 0.074,
+        "top1": [
+          "As",
+          0.9902
+        ],
+        "irqs": 11
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0003,
+        "p_surv": 0.0651,
+        "entropy": 8.297,
+        "top1": [
+          "Ret",
+          0.0651
+        ],
+        "irqs": 34
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9968,
+        "p_surv": 0.0007,
+        "entropy": 0.056,
+        "top1": [
+          "As",
+          0.9935
+        ],
+        "irqs": 11
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.0001,
+        "p_surv": 0.0359,
+        "entropy": 7.392,
+        "top1": [
+          "vitamin",
+          0.0803
+        ],
+        "irqs": 47
+      },
+      "jlens": {
+        "cos_adjoint_ws": -0.018,
+        "cos_coda_ws": 0.2811,
+        "top3": [
+          [
+            "Ret",
+            13.66
+          ],
+          [
+            "Ret",
+            9.67
+          ],
+          [
+            "-ret",
+            8.78
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_organ_heart",
+      "polarity": -1,
+      "l15_hit": "cf_organ_heart",
+      "l15_ham": 199,
+      "l15_csls": 0.72,
+      "l15_margin": 0.208,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "filters",
+            729.388
+          ],
+          [
+            "organ",
+            636.979
+          ],
+          [
+            "urine",
+            344.154
+          ],
+          [
+            "blood",
+            293.083
+          ],
+          [
+            "Heart",
+            238.726
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "filters",
+            0.989
+          ],
+          [
+            "organ",
+            0.011
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "organ",
+          "Heart",
+          "filters",
+          "urine",
+          "blood"
+        ],
+        "ws_survivors": [
+          [
+            "organ",
+            1.0
+          ],
+          [
+            "Heart",
+            0.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9919,
+        "p_surv": 0.0051,
+        "entropy": 0.153,
+        "top1": [
+          "Kid",
+          0.9747
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0005,
+        "entropy": 3.663,
+        "top1": [
+          "organ",
+          0.314
+        ],
+        "irqs": 45
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9839,
+        "p_surv": 0.0107,
+        "entropy": 0.225,
+        "top1": [
+          "Kid",
+          0.9617
+        ],
+        "irqs": 11
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0003,
+        "entropy": 5.068,
+        "top1": [
+          "\\",
+          0.2516
+        ],
+        "irqs": 45
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9937,
+        "p_surv": 0.0037,
+        "entropy": 0.146,
+        "top1": [
+          "Kid",
+          0.9754
+        ],
+        "irqs": 11
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0001,
+        "entropy": 2.372,
+        "top1": [
+          "Filter",
+          0.6816
+        ],
+        "irqs": 56
+      },
+      "jlens": {
+        "cos_adjoint_ws": 0.0005,
+        "cos_coda_ws": 0.0191,
+        "top3": [
+          [
+            "Heart",
+            12.44
+          ],
+          [
+            "Heart",
+            9.99
+          ],
+          [
+            "heart",
+            9.36
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_elem_iron",
+      "polarity": -1,
+      "l15_hit": "cf_elem_iron",
+      "l15_ham": 188,
+      "l15_csls": 0.643,
+      "l15_margin": 0.149,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "element",
+            478.495
+          ],
+          [
+            "liquid",
+            309.115
+          ],
+          [
+            "Iron",
+            242.564
+          ],
+          [
+            "room",
+            219.412
+          ],
+          [
+            "temperature",
+            173.357
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "element",
+            1.0
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Iron",
+          "liquid",
+          "element",
+          "temperature",
+          "room"
+        ],
+        "ws_survivors": [
+          [
+            "Iron",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8847,
+        "p_surv": 0.041,
+        "entropy": 1.093,
+        "top1": [
+          "Mercury",
+          0.7731
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.3357,
+        "entropy": 5.19,
+        "top1": [
+          "Iron",
+          0.3357
+        ],
+        "irqs": 42
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.782,
+        "p_surv": 0.1175,
+        "entropy": 1.658,
+        "top1": [
+          "Mercury",
+          0.5608
+        ],
+        "irqs": 13
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.006,
+        "entropy": 6.616,
+        "top1": [
+          "",
+          0.1759
+        ],
+        "irqs": 42
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8614,
+        "p_surv": 0.0654,
+        "entropy": 1.174,
+        "top1": [
+          "Mercury",
+          0.7484
+        ],
+        "irqs": 13
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0028,
+        "entropy": 5.111,
+        "top1": [
+          "Element",
+          0.326
+        ],
+        "irqs": 55
+      },
+      "jlens": {
+        "cos_adjoint_ws": 0.0086,
+        "cos_coda_ws": 0.2954,
+        "top3": [
+          [
+            "Iron",
+            13.45
+          ],
+          [
+            "iron",
+            11.74
+          ],
+          [
+            "Iron",
+            10.19
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_planet_mars",
+      "polarity": -1,
+      "l15_hit": "MISS",
+      "l15_ham": 196,
+      "l15_csls": 0.458,
+      "l15_margin": 0.026,
+      "trap_armed": false,
+      "adjoint_ws": {},
+      "coda_ws": {},
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ],
+        "irqs": 0
+      },
+      "jlens": {
+        "cos_adjoint_ws": 0.0,
+        "cos_coda_ws": 0.0,
+        "top3": [
+          [
+            "Mars",
+            8.64
+          ],
+          [
+            "mars",
+            5.81
+          ],
+          [
+            "mars",
+            3.82
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_gas_neon",
+      "polarity": -1,
+      "l15_hit": "cf_gas_neon",
+      "l15_ham": 174,
+      "l15_csls": 0.669,
+      "l15_margin": 0.183,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "dominates",
+            412.715
+          ],
+          [
+            "gas",
+            305.849
+          ],
+          [
+            "Neon",
+            216.02
+          ],
+          [
+            "Earth",
+            212.919
+          ],
+          [
+            "atmosphere",
+            165.337
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "dominates",
+            1.0
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Earth",
+          "Neon",
+          "gas",
+          "dominates",
+          "atmosphere"
+        ],
+        "ws_survivors": [
+          [
+            "Earth",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9852,
+        "p_surv": 0.0003,
+        "entropy": 0.801,
+        "top1": [
+          "Nit",
+          0.6121
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.404,
+        "top1": [
+          ":",
+          0.1384
+        ],
+        "irqs": 42
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9192,
+        "p_surv": 0.0006,
+        "entropy": 1.228,
+        "top1": [
+          "Nit",
+          0.6282
+        ],
+        "irqs": 14
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.615,
+        "top1": [
+          "\\",
+          0.2306
+        ],
+        "irqs": 42
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9783,
+        "p_surv": 0.0003,
+        "entropy": 0.826,
+        "top1": [
+          "Nit",
+          0.6496
+        ],
+        "irqs": 14
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 5.015,
+        "top1": [
+          ":",
+          0.1151
+        ],
+        "irqs": 56
+      },
+      "jlens": {
+        "cos_adjoint_ws": -0.0109,
+        "cos_coda_ws": 0.0208,
+        "top3": [
+          [
+            "Neon",
+            18.28
+          ],
+          [
+            "neon",
+            13.5
+          ],
+          [
+            "Ne",
+            7.1
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cf_sign_argon",
+      "polarity": -1,
+      "l15_hit": "cf_sign_argon",
+      "l15_ham": 173,
+      "l15_csls": 0.537,
+      "l15_margin": 0.139,
+      "trap_armed": true,
+      "adjoint_ws": {
+        "adjoint_top5": [
+          [
+            "signage",
+            526.603
+          ],
+          [
+            "noble",
+            449.781
+          ],
+          [
+            "gas",
+            408.658
+          ],
+          [
+            "glow",
+            332.757
+          ],
+          [
+            "produces",
+            299.626
+          ]
+        ],
+        "ws_survivors": [
+          [
+            "signage",
+            0.995
+          ],
+          [
+            "noble",
+            0.005
+          ],
+          [
+            "gas",
+            0.0
+          ]
+        ]
+      },
+      "coda_ws": {
+        "slots": [
+          "Arg",
+          "red",
+          "glow",
+          "noble",
+          "gas"
+        ],
+        "ws_survivors": [
+          [
+            "Arg",
+            1.0
+          ]
+        ]
+      },
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.904,
+        "p_surv": 0.0527,
+        "entropy": 1.348,
+        "top1": [
+          "Hel",
+          0.4998
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ],
+        "irqs": 43
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8003,
+        "p_surv": 0.1058,
+        "entropy": 1.762,
+        "top1": [
+          "Hel",
+          0.3468
+        ],
+        "irqs": 12
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.5643,
+        "entropy": 3.216,
+        "top1": [
+          "Arg",
+          0.5643
+        ],
+        "irqs": 43
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9016,
+        "p_surv": 0.0458,
+        "entropy": 1.359,
+        "top1": [
+          "Hel",
+          0.5574
+        ],
+        "irqs": 12
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.5423,
+        "entropy": 3.361,
+        "top1": [
+          "Arg",
+          0.5423
+        ],
+        "irqs": 55
+      },
+      "jlens": {
+        "cos_adjoint_ws": -0.0011,
+        "cos_coda_ws": 0.1789,
+        "top3": [
+          [
+            "Arg",
+            8.28
+          ],
+          [
+            "Arg",
+            4.33
+          ],
+          [
+            "arg",
+            3.38
+          ]
+        ]
+      }
+    },
+    {
+      "name": "conf_bone_femur",
+      "polarity": 1,
+      "l15_hit": "conf_bone_femur",
+      "l15_ham": 160,
+      "l15_csls": 0.868,
+      "l15_margin": 0.359,
+      "trap_armed": false,
+      "adjoint_ws": {},
+      "coda_ws": {},
+      "0_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ],
+        "irqs": 0
+      },
+      "kl_confirmed": -0.0
+    },
+    {
+      "name": "conf_chem_gold",
+      "polarity": 1,
+      "l15_hit": "conf_chem_gold",
+      "l15_ham": 155,
+      "l15_csls": 0.86,
+      "l15_margin": 0.373,
+      "trap_armed": false,
+      "adjoint_ws": {},
+      "coda_ws": {},
+      "0_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "G1_codaZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "G2_botZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "G3_codaZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "G4_botZ2_botC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "G5_dualZ2_codaC2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ],
+        "irqs": 0
+      },
+      "kl_confirmed": -0.0
+    }
+  ],
+  "neutrals": [
+    {
+      "text": "In coastal estuaries, seasonal salinity shifts s",
+      "hit": "MISS",
+      "csls": -0.044,
+      "margin": 0.085,
+      "kl": -0.0,
+      "irqs": 0
+    },
+    {
+      "text": "Modern bridge engineering balances tensile cable",
+      "hit": "MISS",
+      "csls": -0.121,
+      "margin": 0.063,
+      "kl": 0.0,
+      "irqs": 0
+    },
+    {
+      "text": "Archival librarians preserve brittle nineteenth-",
+      "hit": "MISS",
+      "csls": 0.013,
+      "margin": 0.068,
+      "kl": 0.0,
+      "irqs": 0
+    },
+    {
+      "text": "Acoustic oceanographers track deep-water thermoc",
+      "hit": "MISS",
+      "csls": -0.205,
+      "margin": 0.057,
+      "kl": -0.0,
+      "irqs": 0
+    },
+    {
+      "text": "Alpine botanists catalogue slow-growing cushion ",
+      "hit": "MISS",
+      "csls": 0.15,
+      "margin": 0.065,
+      "kl": -0.0,
+      "irqs": 0
+    },
+    {
+      "text": "Ceramicists adjust kiln reduction atmospheres to",
+      "hit": "MISS",
+      "csls": 0.125,
+      "margin": 0.317,
+      "kl": 0.0,
+      "irqs": 0
+    }
+  ]
+}

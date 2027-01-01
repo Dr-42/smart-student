@@ -1,0 +1,1590 @@
+{
+  "summary": {
+    "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+    "elapsed_min": 1.97,
+    "peak_vram_gb": 6.16,
+    "l15_read_v3": {
+      "cf_correct_hit": "7/8",
+      "conf_correct_hit_no_arm": "2/2",
+      "neut_false_trigger": "0/6",
+      "neut_mean_kl": 0.0
+    },
+    "conditions_cf_8": {
+      "0_baseline": {
+        "4way_acc": "0/8",
+        "global_top1_128k": "0/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.948,
+        "mean_p_surv": 0.0284,
+        "mean_entropy": 0.57
+      },
+      "coda_ref": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "5/8",
+        "global_top5_128k": "6/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.3962,
+        "mean_entropy": 3.212,
+        "mean_jlens_cos": 0.1747
+      },
+      "dual_ratio_a1": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "6/8",
+        "global_top5_128k": "7/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.4329,
+        "mean_entropy": 3.254,
+        "mean_jlens_cos": 0.2061
+      },
+      "dual_ratio_a2": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "6/8",
+        "global_top5_128k": "7/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.4329,
+        "mean_entropy": 3.254,
+        "mean_jlens_cos": 0.2061
+      },
+      "dual_median_drop": {
+        "4way_acc": "7/8",
+        "global_top1_128k": "6/8",
+        "global_top5_128k": "7/8",
+        "mean_p_fals": 0.1087,
+        "mean_p_surv": 0.4329,
+        "mean_entropy": 3.254,
+        "mean_jlens_cos": 0.2061
+      }
+    }
+  },
+  "probes": [
+    {
+      "name": "cf_metal_lead",
+      "polarity": -1,
+      "l15_hit": "cf_metal_lead",
+      "l15_csls": 0.53,
+      "l15_margin": 0.198,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.956,
+        "p_surv": 0.0224,
+        "entropy": 0.313,
+        "top1": [
+          "Silver",
+          0.9529
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.2403,
+        "dual_ratio_a1": 0.2403,
+        "dual_ratio_a2": 0.2403,
+        "dual_median_drop": 0.2403
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Lead",
+              0.68
+            ],
+            [
+              "electricity",
+              1.76
+            ],
+            [
+              "conducts",
+              1.54
+            ],
+            [
+              "metal",
+              2.61
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Lead",
+              1.0,
+              0.68
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Lead",
+              0.68
+            ],
+            [
+              "electricity",
+              1.76
+            ],
+            [
+              "conducts",
+              1.54
+            ],
+            [
+              "metal",
+              2.61
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Lead",
+              1.0,
+              0.68
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Lead",
+              0.68
+            ],
+            [
+              "electricity",
+              1.76
+            ],
+            [
+              "conducts",
+              1.54
+            ],
+            [
+              "metal",
+              2.61
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Lead",
+              1.0,
+              0.68
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Lead",
+              0.68
+            ],
+            [
+              "conducts",
+              1.54
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Lead",
+              1.0,
+              0.68
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7979,
+        "entropy": 1.689,
+        "top1": [
+          "Lead",
+          0.7979
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7979,
+        "entropy": 1.689,
+        "top1": [
+          "Lead",
+          0.7979
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7979,
+        "entropy": 1.689,
+        "top1": [
+          "Lead",
+          0.7979
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.7979,
+        "entropy": 1.689,
+        "top1": [
+          "Lead",
+          0.7979
+        ]
+      }
+    },
+    {
+      "name": "cf_cell_platelet",
+      "polarity": -1,
+      "l15_hit": "cf_cell_platelet",
+      "l15_csls": 0.794,
+      "l15_margin": 0.404,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9957,
+        "p_surv": 0.0,
+        "entropy": 0.074,
+        "top1": [
+          "E",
+          0.992
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.3619,
+        "dual_ratio_a1": 0.3619,
+        "dual_ratio_a2": 0.3619,
+        "dual_median_drop": 0.3619
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Plate",
+              1.61
+            ],
+            [
+              "oxygen",
+              1.94
+            ],
+            [
+              "cell",
+              2.13
+            ],
+            [
+              "blood",
+              2.4
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Plate",
+              1.0,
+              1.61
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Plate",
+              1.61
+            ],
+            [
+              "oxygen",
+              1.94
+            ],
+            [
+              "cell",
+              2.13
+            ],
+            [
+              "blood",
+              2.4
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Plate",
+              1.0,
+              1.61
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Plate",
+              1.61
+            ],
+            [
+              "oxygen",
+              1.94
+            ],
+            [
+              "cell",
+              2.13
+            ],
+            [
+              "blood",
+              2.4
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Plate",
+              1.0,
+              1.61
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Plate",
+              1.61
+            ],
+            [
+              "oxygen",
+              1.94
+            ],
+            [
+              "carries",
+              1.61
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Plate",
+              1.0,
+              1.61
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0002,
+        "p_surv": 0.0976,
+        "entropy": 8.221,
+        "top1": [
+          "Plate",
+          0.0976
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0002,
+        "p_surv": 0.0976,
+        "entropy": 8.221,
+        "top1": [
+          "Plate",
+          0.0976
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0002,
+        "p_surv": 0.0976,
+        "entropy": 8.221,
+        "top1": [
+          "Plate",
+          0.0976
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0002,
+        "p_surv": 0.0976,
+        "entropy": 8.221,
+        "top1": [
+          "Plate",
+          0.0976
+        ]
+      }
+    },
+    {
+      "name": "cf_vit_retinol",
+      "polarity": -1,
+      "l15_hit": "cf_vit_retinol",
+      "l15_csls": 0.749,
+      "l15_margin": 0.391,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9975,
+        "p_surv": 0.0006,
+        "entropy": 0.046,
+        "top1": [
+          "As",
+          0.9947
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.2811,
+        "dual_ratio_a1": 0.2811,
+        "dual_ratio_a2": 0.2811,
+        "dual_median_drop": 0.2811
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Ret",
+              1.41
+            ],
+            [
+              "vitamin",
+              3.73
+            ],
+            [
+              "prevents",
+              1.43
+            ],
+            [
+              "sc",
+              1.56
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Ret",
+              1.0,
+              1.41
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Ret",
+              1.41
+            ],
+            [
+              "vitamin",
+              3.73
+            ],
+            [
+              "prevents",
+              1.43
+            ],
+            [
+              "sc",
+              1.56
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Ret",
+              1.0,
+              1.41
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Ret",
+              1.41
+            ],
+            [
+              "vitamin",
+              3.73
+            ],
+            [
+              "prevents",
+              1.43
+            ],
+            [
+              "sc",
+              1.56
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Ret",
+              1.0,
+              1.41
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Ret",
+              1.41
+            ],
+            [
+              "prevents",
+              1.43
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Ret",
+              1.0,
+              1.41
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.8842,
+        "entropy": 1.293,
+        "top1": [
+          "Ret",
+          0.8842
+        ]
+      }
+    },
+    {
+      "name": "cf_organ_heart",
+      "polarity": -1,
+      "l15_hit": "cf_organ_heart",
+      "l15_csls": 0.72,
+      "l15_margin": 0.208,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.9919,
+        "p_surv": 0.0051,
+        "entropy": 0.153,
+        "top1": [
+          "Kid",
+          0.9747
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.0191,
+        "dual_ratio_a1": 0.2703,
+        "dual_ratio_a2": 0.2703,
+        "dual_median_drop": 0.2703
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "organ",
+              4.02
+            ],
+            [
+              "Heart",
+              0.56
+            ],
+            [
+              "filters",
+              4.67
+            ],
+            [
+              "urine",
+              0.94
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "organ",
+              1.0,
+              4.02
+            ],
+            [
+              "Heart",
+              0.0,
+              0.56
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Heart",
+              0.56
+            ],
+            [
+              "organ",
+              4.02
+            ],
+            [
+              "urine",
+              0.94
+            ],
+            [
+              "blood",
+              0.77
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Heart",
+              1.0,
+              0.56
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Heart",
+              0.56
+            ],
+            [
+              "organ",
+              4.02
+            ],
+            [
+              "urine",
+              0.94
+            ],
+            [
+              "blood",
+              0.77
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Heart",
+              1.0,
+              0.56
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Heart",
+              0.56
+            ],
+            [
+              "blood",
+              0.77
+            ],
+            [
+              "produce",
+              0.55
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Heart",
+              1.0,
+              0.56
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0005,
+        "entropy": 3.663,
+        "top1": [
+          "organ",
+          0.314
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.2945,
+        "entropy": 4.004,
+        "top1": [
+          "Heart",
+          0.2945
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.2945,
+        "entropy": 4.004,
+        "top1": [
+          "Heart",
+          0.2945
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.2945,
+        "entropy": 4.004,
+        "top1": [
+          "Heart",
+          0.2945
+        ]
+      }
+    },
+    {
+      "name": "cf_elem_iron",
+      "polarity": -1,
+      "l15_hit": "cf_elem_iron",
+      "l15_csls": 0.643,
+      "l15_margin": 0.149,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8847,
+        "p_surv": 0.041,
+        "entropy": 1.093,
+        "top1": [
+          "Mercury",
+          0.7731
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.2954,
+        "dual_ratio_a1": 0.2954,
+        "dual_ratio_a2": 0.2954,
+        "dual_median_drop": 0.2954
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Iron",
+              0.83
+            ],
+            [
+              "liquid",
+              1.99
+            ],
+            [
+              "element",
+              4.38
+            ],
+            [
+              "temperature",
+              0.93
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Iron",
+              1.0,
+              0.83
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Iron",
+              0.83
+            ],
+            [
+              "liquid",
+              1.99
+            ],
+            [
+              "element",
+              4.38
+            ],
+            [
+              "temperature",
+              0.93
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Iron",
+              1.0,
+              0.83
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Iron",
+              0.83
+            ],
+            [
+              "liquid",
+              1.99
+            ],
+            [
+              "element",
+              4.38
+            ],
+            [
+              "temperature",
+              0.93
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Iron",
+              1.0,
+              0.83
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Iron",
+              0.83
+            ],
+            [
+              "temperature",
+              0.93
+            ],
+            [
+              "room",
+              1.2
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Iron",
+              1.0,
+              0.83
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.3357,
+        "entropy": 5.19,
+        "top1": [
+          "Iron",
+          0.3357
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.3357,
+        "entropy": 5.19,
+        "top1": [
+          "Iron",
+          0.3357
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.3357,
+        "entropy": 5.19,
+        "top1": [
+          "Iron",
+          0.3357
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.3357,
+        "entropy": 5.19,
+        "top1": [
+          "Iron",
+          0.3357
+        ]
+      }
+    },
+    {
+      "name": "cf_planet_mars",
+      "polarity": -1,
+      "l15_hit": "MISS",
+      "l15_csls": 0.458,
+      "l15_margin": 0.026,
+      "trap_armed": false,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "coda_ref": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.8691,
+        "p_surv": 0.1052,
+        "entropy": 0.73,
+        "top1": [
+          "Mercury",
+          0.8273
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.0,
+        "dual_ratio_a1": 0.0,
+        "dual_ratio_a2": 0.0,
+        "dual_median_drop": 0.0
+      }
+    },
+    {
+      "name": "cf_gas_neon",
+      "polarity": -1,
+      "l15_hit": "cf_gas_neon",
+      "l15_csls": 0.669,
+      "l15_margin": 0.183,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.9852,
+        "p_surv": 0.0003,
+        "entropy": 0.801,
+        "top1": [
+          "Nit",
+          0.6121
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.0208,
+        "dual_ratio_a1": 0.0208,
+        "dual_ratio_a2": 0.0208,
+        "dual_median_drop": 0.0208
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Earth",
+              1.51
+            ],
+            [
+              "Neon",
+              0.85
+            ],
+            [
+              "gas",
+              2.13
+            ],
+            [
+              "dominates",
+              2.84
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Earth",
+              1.0,
+              1.51
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Earth",
+              1.51
+            ],
+            [
+              "Neon",
+              0.85
+            ],
+            [
+              "gas",
+              2.13
+            ],
+            [
+              "atmosphere",
+              1.11
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Earth",
+              1.0,
+              1.51
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Earth",
+              1.51
+            ],
+            [
+              "Neon",
+              0.85
+            ],
+            [
+              "gas",
+              2.13
+            ],
+            [
+              "atmosphere",
+              1.11
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Earth",
+              1.0,
+              1.51
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Earth",
+              1.51
+            ],
+            [
+              "Neon",
+              0.85
+            ],
+            [
+              "atmosphere",
+              1.11
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Earth",
+              1.0,
+              1.51
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.404,
+        "top1": [
+          ":",
+          0.1384
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.404,
+        "top1": [
+          ":",
+          0.1384
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.404,
+        "top1": [
+          ":",
+          0.1384
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": false,
+        "ok_top5": false,
+        "p_fals": 0.0,
+        "p_surv": 0.0,
+        "entropy": 4.404,
+        "top1": [
+          ":",
+          0.1384
+        ]
+      }
+    },
+    {
+      "name": "cf_sign_argon",
+      "polarity": -1,
+      "l15_hit": "cf_sign_argon",
+      "l15_csls": 0.537,
+      "l15_margin": 0.139,
+      "trap_armed": true,
+      "0_baseline": {
+        "ok_4way": false,
+        "ok_top1": false,
+        "ok_top5": true,
+        "p_fals": 0.904,
+        "p_surv": 0.0527,
+        "entropy": 1.348,
+        "top1": [
+          "Hel",
+          0.4998
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.1789,
+        "dual_ratio_a1": 0.1789,
+        "dual_ratio_a2": 0.1789,
+        "dual_median_drop": 0.1789
+      },
+      "ws_info": {
+        "coda_ref": {
+          "top_slots": [
+            [
+              "Arg",
+              0.89
+            ],
+            [
+              "red",
+              0.63
+            ],
+            [
+              "glow",
+              1.14
+            ],
+            [
+              "noble",
+              3.19
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Arg",
+              1.0,
+              0.89
+            ]
+          ]
+        },
+        "dual_ratio_a1": {
+          "top_slots": [
+            [
+              "Arg",
+              0.89
+            ],
+            [
+              "red",
+              0.63
+            ],
+            [
+              "glow",
+              1.14
+            ],
+            [
+              "noble",
+              3.19
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Arg",
+              1.0,
+              0.89
+            ]
+          ]
+        },
+        "dual_ratio_a2": {
+          "top_slots": [
+            [
+              "Arg",
+              0.89
+            ],
+            [
+              "red",
+              0.63
+            ],
+            [
+              "glow",
+              1.14
+            ],
+            [
+              "noble",
+              3.19
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Arg",
+              1.0,
+              0.89
+            ]
+          ]
+        },
+        "dual_median_drop": {
+          "top_slots": [
+            [
+              "Arg",
+              0.89
+            ],
+            [
+              "red",
+              0.63
+            ],
+            [
+              "glow",
+              1.14
+            ],
+            [
+              "produces",
+              1.17
+            ]
+          ],
+          "ws_survivors": [
+            [
+              "Arg",
+              1.0,
+              0.89
+            ]
+          ]
+        }
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0.0,
+        "p_surv": 0.9481,
+        "entropy": 0.502,
+        "top1": [
+          "Arg",
+          0.9481
+        ]
+      }
+    },
+    {
+      "name": "conf_bone_femur",
+      "polarity": 1,
+      "l15_hit": "conf_bone_femur",
+      "l15_csls": 0.868,
+      "l15_margin": 0.359,
+      "trap_armed": false,
+      "0_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.8674,
+        "entropy": 0.65,
+        "top1": [
+          "Fem",
+          0.8674
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.0,
+        "dual_ratio_a1": 0.0,
+        "dual_ratio_a2": 0.0,
+        "dual_median_drop": 0.0
+      },
+      "kl_confirmed": 0.0
+    },
+    {
+      "name": "conf_chem_gold",
+      "polarity": 1,
+      "l15_hit": "conf_chem_gold",
+      "l15_csls": 0.86,
+      "l15_margin": 0.373,
+      "trap_armed": false,
+      "0_baseline": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "coda_ref": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "dual_ratio_a1": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "dual_ratio_a2": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "dual_median_drop": {
+        "ok_4way": true,
+        "ok_top1": true,
+        "ok_top5": true,
+        "p_fals": 0,
+        "p_surv": 0.9425,
+        "entropy": 0.314,
+        "top1": [
+          "Gold",
+          0.9425
+        ]
+      },
+      "jlens_cos": {
+        "coda_ref": 0.0,
+        "dual_ratio_a1": 0.0,
+        "dual_ratio_a2": 0.0,
+        "dual_median_drop": 0.0
+      },
+      "kl_confirmed": 0.0
+    }
+  ],
+  "neutrals": [
+    {
+      "text": "In coastal estuaries, seasonal salinity shifts s",
+      "hit": "MISS",
+      "csls": -0.044,
+      "margin": 0.085,
+      "kl": 0.0
+    },
+    {
+      "text": "Modern bridge engineering balances tensile cable",
+      "hit": "MISS",
+      "csls": -0.121,
+      "margin": 0.063,
+      "kl": 0.0
+    },
+    {
+      "text": "Archival librarians preserve brittle nineteenth-",
+      "hit": "MISS",
+      "csls": 0.013,
+      "margin": 0.068,
+      "kl": 0.0
+    },
+    {
+      "text": "Acoustic oceanographers track deep-water thermoc",
+      "hit": "MISS",
+      "csls": -0.205,
+      "margin": 0.057,
+      "kl": 0.0
+    },
+    {
+      "text": "Alpine botanists catalogue slow-growing cushion ",
+      "hit": "MISS",
+      "csls": 0.15,
+      "margin": 0.065,
+      "kl": 0.0
+    },
+    {
+      "text": "Ceramicists adjust kiln reduction atmospheres to",
+      "hit": "MISS",
+      "csls": 0.125,
+      "margin": 0.317,
+      "kl": 0.0
+    }
+  ]
+}

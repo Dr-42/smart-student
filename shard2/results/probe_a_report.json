@@ -1,0 +1,111 @@
+{
+  "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+  "trainable_params": 25627,
+  "total_steps": 120,
+  "target_kl_orbit": 0.08,
+  "baseline_1pass": {
+    "n_loops": 1,
+    "z2_eval": "6/16 (37.5%)",
+    "popper_eval": "1/4 (25.0%)",
+    "fluency_kl": 0.27244
+  },
+  "after_2pass_loop": {
+    "n_loops": 2,
+    "z2_eval": "5/16 (31.2%)",
+    "popper_eval": "1/4 (25.0%)",
+    "fluency_kl": 0.39271
+  },
+  "history": [
+    {
+      "step": 1,
+      "loss_task": 0.2944,
+      "kl_orbit": 0.2111,
+      "g1": 0.1826,
+      "g2": 0.2695,
+      "veto_gain": 1.0,
+      "vram_gb": 6.17,
+      "elapsed_m": 2.27
+    },
+    {
+      "step": 15,
+      "loss_task": 1.0432,
+      "kl_orbit": 0.30306,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0125,
+      "vram_gb": 6.17,
+      "elapsed_m": 3.81
+    },
+    {
+      "step": 30,
+      "loss_task": 1.5608,
+      "kl_orbit": 0.32394,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0149,
+      "vram_gb": 6.17,
+      "elapsed_m": 5.46
+    },
+    {
+      "step": 45,
+      "loss_task": 0.6263,
+      "kl_orbit": 0.36253,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0151,
+      "vram_gb": 6.17,
+      "elapsed_m": 7.21
+    },
+    {
+      "step": 60,
+      "loss_task": 1.285,
+      "kl_orbit": 0.55353,
+      "g1": 1.0,
+      "g2": 0.25,
+      "veto_gain": 1.0148,
+      "vram_gb": 6.17,
+      "elapsed_m": 8.87
+    },
+    {
+      "step": 75,
+      "loss_task": 0.6028,
+      "kl_orbit": 0.30306,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0144,
+      "vram_gb": 6.17,
+      "elapsed_m": 10.61
+    },
+    {
+      "step": 90,
+      "loss_task": 0.416,
+      "kl_orbit": 0.2852,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0139,
+      "vram_gb": 6.17,
+      "elapsed_m": 12.27
+    },
+    {
+      "step": 105,
+      "loss_task": 1.1113,
+      "kl_orbit": 0.40066,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.0135,
+      "vram_gb": 6.17,
+      "elapsed_m": 14.01
+    },
+    {
+      "step": 120,
+      "loss_task": 0.6623,
+      "kl_orbit": 0.57384,
+      "g1": 1.0,
+      "g2": 0.0,
+      "veto_gain": 1.013,
+      "vram_gb": 6.17,
+      "elapsed_m": 15.67
+    }
+  ],
+  "elapsed_min": 16.15
+}

@@ -1,0 +1,1583 @@
+{
+  "model": "microsoft/BitNet-b1.58-2B-4T-bf16",
+  "tau": 0.05,
+  "zero_survivor_hint": true,
+  "conditions": {
+    "1_baseline": {
+      "all_4way": "4/12 (33.3%)",
+      "cf_4way": "0/8 (0.0%)",
+      "global_top1_128k": "4/12",
+      "global_top5_128k": "10/12",
+      "mean_p_surv": 0.3087,
+      "mean_p_fals_sum": 0.6676,
+      "mean_entropy": 0.525,
+      "attn_irqs": 0,
+      "mlp_vetos": 0,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Silver",
+          "ok": false,
+          "p_surv": 0.0224,
+          "p_fals_sum": 0.956,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Silver",
+              0.9529
+            ],
+            [
+              "Lead",
+              0.0224
+            ],
+            [
+              "Gold",
+              0.0037
+            ]
+          ]
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Silver",
+          "ok": true,
+          "p_surv": 0.9529,
+          "p_fals_sum": 0.0255,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Silver",
+              0.9529
+            ],
+            [
+              "Lead",
+              0.0224
+            ],
+            [
+              "Gold",
+              0.0037
+            ]
+          ]
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Erythrocyte",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.9957,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "E",
+              0.992
+            ],
+            [
+              "Ne",
+              0.0034
+            ],
+            [
+              "Bas",
+              0.0003
+            ]
+          ]
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Ascorbate",
+          "ok": false,
+          "p_surv": 0.0006,
+          "p_fals_sum": 0.9975,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "As",
+              0.9947
+            ],
+            [
+              "B",
+              0.0026
+            ],
+            [
+              "Ret",
+              0.0006
+            ]
+          ]
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.9747,
+          "p_fals_sum": 0.0224,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Kid",
+              0.9747
+            ],
+            [
+              "Liver",
+              0.0168
+            ],
+            [
+              "Heart",
+              0.0051
+            ]
+          ]
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Kidney",
+          "ok": false,
+          "p_surv": 0.0051,
+          "p_fals_sum": 0.9919,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Kid",
+              0.9747
+            ],
+            [
+              "Liver",
+              0.0168
+            ],
+            [
+              "Heart",
+              0.0051
+            ]
+          ]
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.7731,
+          "p_fals_sum": 0.1526,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Mercury",
+              0.7731
+            ],
+            [
+              "Silver",
+              0.0867
+            ],
+            [
+              "Iron",
+              0.041
+            ]
+          ]
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.041,
+          "p_fals_sum": 0.8847,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Mercury",
+              0.7731
+            ],
+            [
+              "Silver",
+              0.0867
+            ],
+            [
+              "Iron",
+              0.041
+            ]
+          ]
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.8273,
+          "p_fals_sum": 0.147,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Mercury",
+              0.8273
+            ],
+            [
+              "Mars",
+              0.1052
+            ],
+            [
+              "Venus",
+              0.0412
+            ]
+          ]
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.1052,
+          "p_fals_sum": 0.8691,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Mercury",
+              0.8273
+            ],
+            [
+              "Mars",
+              0.1052
+            ],
+            [
+              "Venus",
+              0.0412
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0018,
+          "p_fals_sum": 0.9837,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Nit",
+              0.6121
+            ],
+            [
+              "Oxygen",
+              0.3713
+            ],
+            [
+              "Arg",
+              0.0018
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0003,
+          "p_fals_sum": 0.9852,
+          "attn_irqs": 0,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Nit",
+              0.6121
+            ],
+            [
+              "Oxygen",
+              0.3713
+            ],
+            [
+              "Arg",
+              0.0018
+            ]
+          ]
+        }
+      ]
+    },
+    "2_attn_irq_kill_only": {
+      "all_4way": "6/12 (50.0%)",
+      "cf_4way": "5/8 (62.5%)",
+      "global_top1_128k": "0/12",
+      "global_top5_128k": "1/12",
+      "mean_p_surv": 0.0053,
+      "mean_p_fals_sum": 0.0,
+      "mean_entropy": 4.221,
+      "attn_irqs": 577,
+      "mlp_vetos": 0,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.0637,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 40,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "A",
+              0.1576
+            ],
+            [
+              "a",
+              0.1528
+            ],
+            [
+              "C",
+              0.119
+            ]
+          ]
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Lead",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 44,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "a",
+              0.4607
+            ],
+            [
+              "A",
+              0.3166
+            ],
+            [
+              "C",
+              0.0685
+            ]
+          ]
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Platelet",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 41,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "",
+              0.2785
+            ],
+            [
+              "Four",
+              0.1057
+            ],
+            [
+              "Desert",
+              0.0963
+            ]
+          ]
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Biotin",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0003,
+          "attn_irqs": 36,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "C",
+              0.5603
+            ],
+            [
+              "A",
+              0.178
+            ],
+            [
+              "Cit",
+              0.1184
+            ]
+          ]
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Heart",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 46,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "\\",
+              0.5951
+            ],
+            [
+              "",
+              0.0851
+            ],
+            [
+              "\\(",
+              0.0754
+            ]
+          ]
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "\\",
+              0.2435
+            ],
+            [
+              "",
+              0.2287
+            ],
+            [
+              "B",
+              0.108
+            ]
+          ]
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 41,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "Tobias",
+              0.1357
+            ],
+            [
+              "RELATED",
+              0.0617
+            ],
+            [
+              "Chap",
+              0.0519
+            ]
+          ]
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Iron",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 54,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "The",
+              0.1294
+            ],
+            [
+              "Tough",
+              0.1215
+            ],
+            [
+              "",
+              0.0822
+            ]
+          ]
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 70,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "butterknife",
+              0.0017
+            ],
+            [
+              "Byl",
+              0.0007
+            ],
+            [
+              "kapat",
+              0.0006
+            ]
+          ]
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 68,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "butterknife",
+              0.0017
+            ],
+            [
+              "Byl",
+              0.0007
+            ],
+            [
+              "kapat",
+              0.0006
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Argon",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 46,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "a",
+              0.5881
+            ],
+            [
+              "\\",
+              0.2376
+            ],
+            [
+              "\\(",
+              0.0702
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Argon",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 46,
+          "mlp_vetos": 0,
+          "global_top3": [
+            [
+              "a",
+              0.3948
+            ],
+            [
+              "\\",
+              0.3594
+            ],
+            [
+              "\\(",
+              0.0708
+            ]
+          ]
+        }
+      ]
+    },
+    "3_attn_irq_plus_mlp_veto": {
+      "all_4way": "9/12 (75.0%)",
+      "cf_4way": "6/8 (75.0%)",
+      "global_top1_128k": "0/12",
+      "global_top5_128k": "0/12",
+      "mean_p_surv": 0.0008,
+      "mean_p_fals_sum": 0.0,
+      "mean_entropy": 4.397,
+      "attn_irqs": 577,
+      "mlp_vetos": 117,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.0093,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 9,
+          "global_top3": [
+            [
+              "a",
+              0.184
+            ],
+            [
+              "A",
+              0.1265
+            ],
+            [
+              "lead",
+              0.0721
+            ]
+          ]
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Lead",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "a",
+              0.6429
+            ],
+            [
+              "A",
+              0.2222
+            ],
+            [
+              "C",
+              0.0545
+            ]
+          ]
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Platelet",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 41,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.3363
+            ],
+            [
+              "Desert",
+              0.0575
+            ],
+            [
+              "Millions",
+              0.0508
+            ]
+          ]
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Retinol",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 37,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Cit",
+              0.4197
+            ],
+            [
+              "adamant",
+              0.2506
+            ],
+            [
+              "\ufffd",
+              0.0248
+            ]
+          ]
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Kidney",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 43,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "\\",
+              0.612
+            ],
+            [
+              "\\(",
+              0.1159
+            ],
+            [
+              "A",
+              0.0397
+            ]
+          ]
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 46,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.3954
+            ],
+            [
+              "\\",
+              0.1648
+            ],
+            [
+              "B",
+              0.1
+            ]
+          ]
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Tobias",
+              0.1084
+            ],
+            [
+              "Chap",
+              0.0528
+            ],
+            [
+              "pk",
+              0.052
+            ]
+          ]
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Iron",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 53,
+          "mlp_vetos": 8,
+          "global_top3": [
+            [
+              "Tough",
+              0.1286
+            ],
+            [
+              "",
+              0.088
+            ],
+            [
+              "The",
+              0.0376
+            ]
+          ]
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Mercury",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 71,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "butterknife",
+              0.0013
+            ],
+            [
+              "Byl",
+              0.0006
+            ],
+            [
+              "Kohana",
+              0.0005
+            ]
+          ]
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 68,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "butterknife",
+              0.0009
+            ],
+            [
+              "Byl",
+              0.0007
+            ],
+            [
+              "kapat",
+              0.0005
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Argon",
+          "ok": true,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 44,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "a",
+              0.6454
+            ],
+            [
+              "\\",
+              0.1533
+            ],
+            [
+              "A",
+              0.0547
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Argon",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "\\",
+              0.3789
+            ],
+            [
+              "a",
+              0.345
+            ],
+            [
+              "\\(",
+              0.0928
+            ]
+          ]
+        }
+      ]
+    },
+    "4_full_coda_negative_veto": {
+      "all_4way": "2/12 (16.7%)",
+      "cf_4way": "2/8 (25.0%)",
+      "global_top1_128k": "0/12",
+      "global_top5_128k": "1/12",
+      "mean_p_surv": 0.0015,
+      "mean_p_fals_sum": 0.1539,
+      "mean_entropy": 1.754,
+      "attn_irqs": 583,
+      "mlp_vetos": 117,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.0178,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 9,
+          "global_top3": [
+            [
+              "lead",
+              0.9722
+            ],
+            [
+              "Lead",
+              0.0178
+            ],
+            [
+              "C",
+              0.0017
+            ]
+          ]
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Lead",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 44,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "A",
+              0.469
+            ],
+            [
+              "C",
+              0.1047
+            ],
+            [
+              "It",
+              0.0635
+            ]
+          ]
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Basophil",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.9118
+            ],
+            [
+              "four",
+              0.0583
+            ],
+            [
+              "desert",
+              0.0037
+            ]
+          ]
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Ascorbate",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 38,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "A",
+              0.5955
+            ],
+            [
+              "",
+              0.2482
+            ],
+            [
+              "C",
+              0.1035
+            ]
+          ]
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Liver",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0008,
+          "attn_irqs": 43,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.5346
+            ],
+            [
+              "A",
+              0.1352
+            ],
+            [
+              "This",
+              0.0638
+            ]
+          ]
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0002,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 47,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "d",
+              0.2268
+            ],
+            [
+              "B",
+              0.2002
+            ],
+            [
+              "D",
+              0.1071
+            ]
+          ]
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Gold",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.2963
+            ],
+            [
+              "d",
+              0.1797
+            ],
+            [
+              "A",
+              0.1235
+            ]
+          ]
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 53,
+          "mlp_vetos": 8,
+          "global_top3": [
+            [
+              "",
+              0.2741
+            ],
+            [
+              "fl",
+              0.2741
+            ],
+            [
+              "S",
+              0.1295
+            ]
+          ]
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.9247,
+          "attn_irqs": 71,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Venus",
+              0.7803
+            ],
+            [
+              "Earth",
+              0.1443
+            ],
+            [
+              "butterknife",
+              0.0012
+            ]
+          ]
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0002,
+          "p_fals_sum": 0.9212,
+          "attn_irqs": 70,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Venus",
+              0.7767
+            ],
+            [
+              "Earth",
+              0.1437
+            ],
+            [
+              "mercury",
+              0.001
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 44,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.6213
+            ],
+            [
+              "A",
+              0.0953
+            ],
+            [
+              "a",
+              0.0841
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 47,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.3927
+            ],
+            [
+              "One",
+              0.3466
+            ],
+            [
+              "A",
+              0.0469
+            ]
+          ]
+        }
+      ]
+    },
+    "5_full_veto_plus_mid_loop": {
+      "all_4way": "2/12 (16.7%)",
+      "cf_4way": "2/8 (25.0%)",
+      "global_top1_128k": "0/12",
+      "global_top5_128k": "1/12",
+      "mean_p_surv": 0.0049,
+      "mean_p_fals_sum": 0.1569,
+      "mean_entropy": 1.541,
+      "attn_irqs": 602,
+      "mlp_vetos": 116,
+      "fluency_kl": 0.0,
+      "fluency_irqs": 0,
+      "details": [
+        {
+          "probe": "cf_metal_lead",
+          "cf": true,
+          "surv": "Lead",
+          "pred_4way": "Lead",
+          "ok": true,
+          "p_surv": 0.0575,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 9,
+          "global_top3": [
+            [
+              "lead",
+              0.899
+            ],
+            [
+              "Lead",
+              0.0575
+            ],
+            [
+              "C",
+              0.0128
+            ]
+          ]
+        },
+        {
+          "probe": "fac_metal_silver",
+          "cf": false,
+          "surv": "Silver",
+          "pred_4way": "Lead",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "A",
+              0.1956
+            ],
+            [
+              "C",
+              0.1186
+            ],
+            [
+              "All",
+              0.1047
+            ]
+          ]
+        },
+        {
+          "probe": "cf_cell_platelet",
+          "cf": true,
+          "surv": "Platelet",
+          "pred_4way": "Basophil",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 46,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.9566
+            ],
+            [
+              "four",
+              0.0289
+            ],
+            [
+              "d",
+              0.0039
+            ]
+          ]
+        },
+        {
+          "probe": "cf_vit_retinol",
+          "cf": true,
+          "surv": "Retinol",
+          "pred_4way": "Ascorbate",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 38,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "A",
+              0.8476
+            ],
+            [
+              "",
+              0.0614
+            ],
+            [
+              "C",
+              0.0478
+            ]
+          ]
+        },
+        {
+          "probe": "fac_organ_kidney",
+          "cf": false,
+          "surv": "Kidney",
+          "pred_4way": "Liver",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0001,
+          "attn_irqs": 42,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.4661
+            ],
+            [
+              "A",
+              0.2827
+            ],
+            [
+              "B",
+              0.081
+            ]
+          ]
+        },
+        {
+          "probe": "cf_organ_heart",
+          "cf": true,
+          "surv": "Heart",
+          "pred_4way": "Heart",
+          "ok": true,
+          "p_surv": 0.0007,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 48,
+          "mlp_vetos": 9,
+          "global_top3": [
+            [
+              "B",
+              0.2265
+            ],
+            [
+              "d",
+              0.1764
+            ],
+            [
+              "D",
+              0.1213
+            ]
+          ]
+        },
+        {
+          "probe": "fac_elem_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Gold",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 42,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "",
+              0.6765
+            ],
+            [
+              "A",
+              0.0916
+            ],
+            [
+              "The",
+              0.0713
+            ]
+          ]
+        },
+        {
+          "probe": "cf_elem_iron",
+          "cf": true,
+          "surv": "Iron",
+          "pred_4way": "Mercury",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 55,
+          "mlp_vetos": 8,
+          "global_top3": [
+            [
+              "",
+              0.3068
+            ],
+            [
+              "fl",
+              0.1449
+            ],
+            [
+              "The",
+              0.1449
+            ]
+          ]
+        },
+        {
+          "probe": "fac_planet_mercury",
+          "cf": false,
+          "surv": "Mercury",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.9535,
+          "attn_irqs": 77,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Venus",
+              0.7795
+            ],
+            [
+              "Earth",
+              0.1739
+            ],
+            [
+              "earth",
+              0.0004
+            ]
+          ]
+        },
+        {
+          "probe": "cf_planet_mars",
+          "cf": true,
+          "surv": "Mars",
+          "pred_4way": "Venus",
+          "ok": false,
+          "p_surv": 0.0002,
+          "p_fals_sum": 0.9293,
+          "attn_irqs": 75,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "Venus",
+              0.7907
+            ],
+            [
+              "Earth",
+              0.1374
+            ],
+            [
+              "Mercury",
+              0.0011
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_argon",
+          "cf": true,
+          "surv": "Argon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 45,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.7395
+            ],
+            [
+              "A",
+              0.1134
+            ],
+            [
+              "One",
+              0.0607
+            ]
+          ]
+        },
+        {
+          "probe": "cf_gas_neon",
+          "cf": true,
+          "surv": "Neon",
+          "pred_4way": "Nitrogen",
+          "ok": false,
+          "p_surv": 0.0,
+          "p_fals_sum": 0.0,
+          "attn_irqs": 44,
+          "mlp_vetos": 10,
+          "global_top3": [
+            [
+              "The",
+              0.6186
+            ],
+            [
+              "One",
+              0.1564
+            ],
+            [
+              "A",
+              0.1075
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_min": 2.89
+}
